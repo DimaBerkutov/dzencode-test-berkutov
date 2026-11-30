@@ -1,0 +1,65 @@
+@use 'sass:map';
+@use 'variables' as *;
+
+$breakpoints: (
+  sm: $breakpoint-sm,
+  md: $breakpoint-md,
+  lg: $breakpoint-lg,
+  xl: $breakpoint-xl,
+);
+
+@mixin media-up($size) {
+  @media (min-width: map.get($breakpoints, $size)) {
+    @content;
+  }
+}
+
+@mixin media-down($size) {
+  @media (max-width: (map.get($breakpoints, $size) - 1px)) {
+    @content;
+  }
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin card {
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-sm;
+  box-shadow: $shadow-card;
+}
+
+@mixin round-button($size: 32px, $bg: $color-accent) {
+  @include flex-center;
+
+  width: $size;
+  height: $size;
+  padding: 0;
+  border: none;
+  border-radius: $radius-round;
+  background-color: $bg;
+  color: $color-text-inverse;
+  cursor: pointer;
+  transition: background-color $transition-fast;
+}
+
+@mixin text-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  border: 0;
+}
