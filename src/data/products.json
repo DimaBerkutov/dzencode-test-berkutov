@@ -1,0 +1,392 @@
+[
+  {
+    "id": 1,
+    "serialNumber": 123456789,
+    "isNew": 1,
+    "status": "free",
+    "photo": "/images/products/monitors.jpg",
+    "title": "Gigabyte Technology G27F 27\" IPS",
+    "type": "Monitors",
+    "specification": "27 inch",
+    "guarantee": {
+      "start": "2017-04-06 00:00:00",
+      "end": "2020-04-06 00:00:00"
+    },
+    "price": [
+      {
+        "value": 250,
+        "symbol": "USD",
+        "isDefault": 0
+      },
+      {
+        "value": 11000,
+        "symbol": "UAH",
+        "isDefault": 1
+      }
+    ],
+    "group": "Second floor workstations",
+    "user": null,
+    "orderId": 1,
+    "date": "2017-04-06 10:15:00"
+  },
+  {
+    "id": 2,
+    "serialNumber": 123456790,
+    "isNew": 1,
+    "status": "free",
+    "photo": "/images/products/monitors.jpg",
+    "title": "Dell P2419H 24\" IPS",
+    "type": "Monitors",
+    "specification": "24 inch",
+    "guarantee": {
+      "start": "2017-04-06 00:00:00",
+      "end": "2020-04-06 00:00:00"
+    },
+    "price": [
+      {
+        "value": 180,
+        "symbol": "USD",
+        "isDefault": 0
+      },
+      {
+        "value": 7920,
+        "symbol": "UAH",
+        "isDefault": 1
+      }
+    ],
+    "group": "Second floor workstations",
+    "user": null,
+    "orderId": 1,
+    "date": "2017-04-06 10:15:00"
+  },
+  {
+    "id": 3,
+    "serialNumber": 123456791,
+    "isNew": 0,
+    "status": "repair",
+    "photo": "/images/products/monitors.jpg",
+    "title": "Dell P2419H 24\" IPS",
+    "type": "Monitors",
+    "specification": "24 inch",
+    "guarantee": {
+      "start": "2017-04-06 00:00:00",
+      "end": "2020-04-06 00:00:00"
+    },
+    "price": [
+      {
+        "value": 180,
+        "symbol": "USD",
+        "isDefault": 0
+      },
+      {
+        "value": 7920,
+        "symbol": "UAH",
+        "isDefault": 1
+      }
+    ],
+    "group": null,
+    "user": "Alexander Khristorozhdestvensky",
+    "orderId": 1,
+    "date": "2017-04-06 10:15:00"
+  },
+  {
+    "id": 4,
+    "serialNumber": 123456792,
+    "isNew": 1,
+    "status": "free",
+    "photo": "/images/products/monitors.jpg",
+    "title": "Samsung S27R350 27\" IPS",
+    "type": "Monitors",
+    "specification": "27 inch",
+    "guarantee": {
+      "start": "2017-04-06 00:00:00",
+      "end": "2019-04-06 00:00:00"
+    },
+    "price": [
+      {
+        "value": 210,
+        "symbol": "USD",
+        "isDefault": 0
+      },
+      {
+        "value": 9240,
+        "symbol": "UAH",
+        "isDefault": 1
+      }
+    ],
+    "group": "Design team",
+    "user": null,
+    "orderId": 1,
+    "date": "2017-04-06 10:15:00"
+  },
+  {
+    "id": 5,
+    "serialNumber": 223456789,
+    "isNew": 1,
+    "status": "free",
+    "photo": "/images/products/laptops.jpg",
+    "title": "Lenovo ThinkPad T470 14\"",
+    "type": "Laptops",
+    "specification": "14 inch",
+    "guarantee": {
+      "start": "2017-06-29 00:00:00",
+      "end": "2020-06-29 00:00:00"
+    },
+    "price": [
+      {
+        "value": 1100,
+        "symbol": "USD",
+        "isDefault": 0
+      },
+      {
+        "value": 48400,
+        "symbol": "UAH",
+        "isDefault": 1
+      }
+    ],
+    "group": "Sales department",
+    "user": "Olena Kovalenko",
+    "orderId": 2,
+    "date": "2017-06-29 12:09:33"
+  },
+  {
+    "id": 6,
+    "serialNumber": 223456790,
+    "isNew": 1,
+    "status": "free",
+    "photo": "/images/products/laptops.jpg",
+    "title": "Lenovo ThinkPad T470 14\"",
+    "type": "Laptops",
+    "specification": "14 inch",
+    "guarantee": {
+      "start": "2017-06-29 00:00:00",
+      "end": "2020-06-29 00:00:00"
+    },
+    "price": [
+      {
+        "value": 1100,
+        "symbol": "USD",
+        "isDefault": 0
+      },
+      {
+        "value": 48400,
+        "symbol": "UAH",
+        "isDefault": 1
+      }
+    ],
+    "group": "Sales department",
+    "user": "Ivan Petrenko",
+    "orderId": 2,
+    "date": "2017-06-29 12:09:33"
+  },
+  {
+    "id": 7,
+    "serialNumber": 223456791,
+    "isNew": 0,
+    "status": "repair",
+    "photo": "/images/products/laptops.jpg",
+    "title": "HP ProBook 450 G4 15.6\"",
+    "type": "Laptops",
+    "specification": "15.6 inch",
+    "guarantee": {
+      "start": "2017-06-29 00:00:00",
+      "end": "2019-06-29 00:00:00"
+    },
+    "price": [
+      {
+        "value": 850,
+        "symbol": "USD",
+        "isDefault": 0
+      },
+      {
+        "value": 37400,
+        "symbol": "UAH",
+        "isDefault": 1
+      }
+    ],
+    "group": "Sales department",
+    "user": null,
+    "orderId": 2,
+    "date": "2017-06-29 12:09:33"
+  },
+  {
+    "id": 8,
+    "serialNumber": 323456789,
+    "isNew": 1,
+    "status": "free",
+    "photo": "/images/products/phones.jpg",
+    "title": "Samsung Galaxy A5 (2017)",
+    "type": "Phones",
+    "specification": "32 GB",
+    "guarantee": {
+      "start": "2017-09-06 00:00:00",
+      "end": "2018-09-06 00:00:00"
+    },
+    "price": [
+      {
+        "value": 390,
+        "symbol": "USD",
+        "isDefault": 0
+      },
+      {
+        "value": 17160,
+        "symbol": "UAH",
+        "isDefault": 1
+      }
+    ],
+    "group": "Support team",
+    "user": "Maria Shevchenko",
+    "orderId": 3,
+    "date": "2017-09-06 09:40:12"
+  },
+  {
+    "id": 9,
+    "serialNumber": 323456790,
+    "isNew": 1,
+    "status": "free",
+    "photo": "/images/products/phones.jpg",
+    "title": "Samsung Galaxy A5 (2017)",
+    "type": "Phones",
+    "specification": "32 GB",
+    "guarantee": {
+      "start": "2017-09-06 00:00:00",
+      "end": "2018-09-06 00:00:00"
+    },
+    "price": [
+      {
+        "value": 390,
+        "symbol": "USD",
+        "isDefault": 0
+      },
+      {
+        "value": 17160,
+        "symbol": "UAH",
+        "isDefault": 1
+      }
+    ],
+    "group": "Support team",
+    "user": null,
+    "orderId": 3,
+    "date": "2017-09-06 09:40:12"
+  },
+  {
+    "id": 10,
+    "serialNumber": 323456791,
+    "isNew": 0,
+    "status": "repair",
+    "photo": "/images/products/phones.jpg",
+    "title": "Apple iPhone 7",
+    "type": "Phones",
+    "specification": "128 GB",
+    "guarantee": {
+      "start": "2017-09-06 00:00:00",
+      "end": "2018-09-06 00:00:00"
+    },
+    "price": [
+      {
+        "value": 750,
+        "symbol": "USD",
+        "isDefault": 0
+      },
+      {
+        "value": 33000,
+        "symbol": "UAH",
+        "isDefault": 1
+      }
+    ],
+    "group": null,
+    "user": null,
+    "orderId": 3,
+    "date": "2017-09-06 09:40:12"
+  },
+  {
+    "id": 11,
+    "serialNumber": 123456793,
+    "isNew": 1,
+    "status": "free",
+    "photo": "/images/products/monitors.jpg",
+    "title": "LG UltraWide 34WK650-W 34\" IPS FreeSync HDR10",
+    "type": "Monitors",
+    "specification": "34 inch",
+    "guarantee": {
+      "start": "2017-10-12 00:00:00",
+      "end": "2020-10-12 00:00:00"
+    },
+    "price": [
+      {
+        "value": 450,
+        "symbol": "USD",
+        "isDefault": 0
+      },
+      {
+        "value": 19800,
+        "symbol": "UAH",
+        "isDefault": 1
+      }
+    ],
+    "group": "Warehouse and logistics department",
+    "user": null,
+    "orderId": 4,
+    "date": "2017-10-12 16:20:45"
+  },
+  {
+    "id": 12,
+    "serialNumber": 123456794,
+    "isNew": 0,
+    "status": "repair",
+    "photo": "/images/products/monitors.jpg",
+    "title": "LG UltraWide 34WK650-W 34\" IPS FreeSync HDR10",
+    "type": "Monitors",
+    "specification": "34 inch",
+    "guarantee": {
+      "start": "2017-10-12 00:00:00",
+      "end": "2020-10-12 00:00:00"
+    },
+    "price": [
+      {
+        "value": 450,
+        "symbol": "USD",
+        "isDefault": 0
+      },
+      {
+        "value": 19800,
+        "symbol": "UAH",
+        "isDefault": 1
+      }
+    ],
+    "group": "Warehouse and logistics department",
+    "user": null,
+    "orderId": 4,
+    "date": "2017-10-12 16:20:45"
+  },
+  {
+    "id": 13,
+    "serialNumber": 223456792,
+    "isNew": 1,
+    "status": "free",
+    "photo": "/images/products/laptops.jpg",
+    "title": "Dell Latitude 5480 14\"",
+    "type": "Laptops",
+    "specification": "14 inch",
+    "guarantee": {
+      "start": "2017-10-12 00:00:00",
+      "end": "2020-10-12 00:00:00"
+    },
+    "price": [
+      {
+        "value": 980,
+        "symbol": "USD",
+        "isDefault": 0
+      },
+      {
+        "value": 43120,
+        "symbol": "UAH",
+        "isDefault": 1
+      }
+    ],
+    "group": null,
+    "user": "Alexander Khristorozhdestvensky",
+    "orderId": 4,
+    "date": "2017-10-12 16:20:45"
+  }
+]

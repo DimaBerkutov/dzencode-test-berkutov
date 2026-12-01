@@ -1,5 +1,5 @@
-import messages from '@/messages/en.json';
+import { redirect } from 'next/navigation';
 
-export default function HomePage() {
-  return <h1>{messages.home.title}</h1>;
+export default function RootPage() {
+  redirect('/orders');
 }

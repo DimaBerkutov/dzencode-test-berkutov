@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Office monitors for the second floor",
+    "date": "2017-04-06 10:15:00",
+    "description": "Monitors for the new workstations"
+  },
+  {
+    "id": 2,
+    "title": "Laptops for the sales department",
+    "date": "2017-06-29 12:09:33",
+    "description": "Laptops for the new sales managers"
+  },
+  {
+    "id": 3,
+    "title": "Phones for the support team",
+    "date": "2017-09-06 09:40:12",
+    "description": "Phones for the support line"
+  },
+  {
+    "id": 4,
+    "title": "Equipment for the new warehouse on Peremohy Avenue, main office building",
+    "date": "2017-10-12 16:20:45",
+    "description": "Monitors and laptops for the warehouse staff"
+  }
+]

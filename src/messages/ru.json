@@ -3,7 +3,11 @@
     "title": "Inventory",
     "description": "Учёт приходов и продуктов"
   },
-  "home": {
-    "title": "Inventory"
+  "orders": {
+    "title": "Приходы"
+  },
+  "summary": {
+    "orders": "Приходы",
+    "products": "Продукты"
   }
 }

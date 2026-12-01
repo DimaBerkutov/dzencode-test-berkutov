@@ -3,6 +3,7 @@ import { Open_Sans } from 'next/font/google';
 import type { ReactNode } from 'react';
 
 import messages from '@/messages/en.json';
+import StoreProvider from '@/store/StoreProvider';
 import '@/styles/globals.scss';
 
 const openSans = Open_Sans({
@@ -20,7 +21,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={openSans.variable}>
-      <body>{children}</body>
+      <body>
+        <StoreProvider>{children}</StoreProvider>
+      </body>
     </html>
   );
 }

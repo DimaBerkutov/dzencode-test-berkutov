@@ -3,7 +3,11 @@
     "title": "Inventory",
     "description": "Orders and products management"
   },
-  "home": {
-    "title": "Inventory"
+  "orders": {
+    "title": "Orders"
+  },
+  "summary": {
+    "orders": "Orders",
+    "products": "Products"
   }
 }
