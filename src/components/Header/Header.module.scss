@@ -16,9 +16,13 @@
     max-width: 410px;
   }
 
-  &__clock {
+  &__sessions {
     flex-shrink: 0;
     margin-left: auto;
+  }
+
+  &__clock {
+    flex-shrink: 0;
   }
 
   &__language {
@@ -31,6 +35,7 @@
   }
 
   @include media-down(sm) {
+    &__sessions,
     &__language {
       display: none;
     }

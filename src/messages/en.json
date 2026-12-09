@@ -26,7 +26,8 @@
   "header": {
     "search": "Search",
     "today": "Today",
-    "date": "{day} {month}, {year}"
+    "date": "{day} {month}, {year}",
+    "activeSessions": "Active sessions: {count}"
   },
   "sidebar": {
     "navigation": "Main navigation",

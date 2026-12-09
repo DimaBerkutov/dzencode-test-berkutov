@@ -11,6 +11,7 @@ SPA for managing incoming orders and products (Orders & Products). dZENcode test
 - Search by title in the header, live clock, profile photo (stored in localStorage)
 - Login with JWT in an httpOnly cookie, protected pages and API
 - English and Russian UI (language switch in the header and on the Settings page)
+- Real-time counter of active sessions (open tabs) via Socket.io
 
 ## Tech stack
 
@@ -18,6 +19,7 @@ SPA for managing incoming orders and products (Orders & Products). dZENcode test
 - TypeScript (strict)
 - Redux Toolkit + RTK Query
 - next-intl, jose (JWT), Recharts, React Leaflet
+- Socket.io (separate Node.js server in `server/`)
 - SCSS with BEM naming
 - ESLint, Stylelint, Prettier, Husky + lint-staged
 
@@ -39,13 +41,13 @@ Set `JWT_SECRET` in `.env.local` to any long random string, for example:
 node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
 ```
 
-Start the development server:
+Start the development server and the Socket.io server:
 
 ```bash
 npm run dev
 ```
 
-The app will be available at http://localhost:3000.
+The app will be available at http://localhost:3000, the Socket.io server at http://localhost:4000.
 
 Demo account:
 
@@ -59,24 +61,36 @@ npm run build
 npm run start
 ```
 
+## Environment variables
+
+| Variable                 | Default                 | Description                                    |
+| ------------------------ | ----------------------- | ---------------------------------------------- |
+| `JWT_SECRET`             | —                       | secret key for signing session tokens          |
+| `NEXT_PUBLIC_SOCKET_URL` | `http://localhost:4000` | Socket.io server URL for the browser           |
+| `SOCKET_PORT`            | `4000`                  | port of the Socket.io server                   |
+| `CLIENT_URL`             | `http://localhost:3000` | app URL allowed by the Socket.io server (CORS) |
+
 ## npm scripts
 
-| Script                 | Description                                        |
-| ---------------------- | -------------------------------------------------- |
-| `npm run dev`          | start the development server                       |
-| `npm run build`        | create a production build                          |
-| `npm run start`        | run the production build                           |
-| `npm run lint`         | lint the code with ESLint                          |
-| `npm run lint:fix`     | run ESLint with auto-fix                           |
-| `npm run lint:styles`  | lint SCSS with Stylelint                           |
-| `npm run format`       | format the code with Prettier                      |
-| `npm run format:check` | check formatting without changing files            |
-| `npm run typecheck`    | run the TypeScript type check                      |
-| `npm run check`        | run all checks: types, ESLint, Stylelint, Prettier |
+| Script                 | Description                                           |
+| ---------------------- | ----------------------------------------------------- |
+| `npm run dev`          | start the development server and the Socket.io server |
+| `npm run build`        | create a production build                             |
+| `npm run start`        | run the production build and the Socket.io server     |
+| `npm run socket`       | run only the Socket.io server                         |
+| `npm run socket:dev`   | run only the Socket.io server with restart on changes |
+| `npm run lint`         | lint the code with ESLint                             |
+| `npm run lint:fix`     | run ESLint with auto-fix                              |
+| `npm run lint:styles`  | lint SCSS with Stylelint                              |
+| `npm run format`       | format the code with Prettier                         |
+| `npm run format:check` | check formatting without changing files               |
+| `npm run typecheck`    | run the TypeScript type check                         |
+| `npm run check`        | run all checks: types, ESLint, Stylelint, Prettier    |
 
 ## Project structure
 
 ```
+server/           # Socket.io server for the active sessions counter
 src/
 ├─ app/           # pages and layouts (App Router)
 │  ├─ (main)/     # pages with the header and sidebar

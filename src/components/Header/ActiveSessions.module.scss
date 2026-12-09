@@ -1,0 +1,17 @@
+@use 'variables' as *;
+
+.active-sessions {
+  display: flex;
+  gap: $space-sm;
+  align-items: center;
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+
+  &::before {
+    width: 8px;
+    height: 8px;
+    border-radius: $radius-round;
+    background-color: $color-accent;
+    content: '';
+  }
+}

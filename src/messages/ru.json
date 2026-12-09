@@ -26,7 +26,8 @@
   "header": {
     "search": "Поиск",
     "today": "Сегодня",
-    "date": "{day} {month} {year}"
+    "date": "{day} {month} {year}",
+    "activeSessions": "Активных сессий: {count}"
   },
   "sidebar": {
     "navigation": "Главное меню",
