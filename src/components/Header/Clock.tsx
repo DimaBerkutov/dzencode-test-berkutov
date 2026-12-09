@@ -1,7 +1,7 @@
 'use client';
 
 import { useLocale, useTranslations } from 'next-intl';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 
 import ClockIcon from '@/components/icons/ClockIcon';
 import { toDateString } from '@/lib/format';
@@ -13,15 +13,12 @@ export default function Clock() {
   const locale = useLocale();
   const [now, setNow] = useState(() => new Date());
 
-  const formats = useMemo(
-    () => ({
-      day: new Intl.DateTimeFormat(locale, { day: '2-digit' }),
-      month: new Intl.DateTimeFormat(locale, { month: 'short' }),
-      year: new Intl.DateTimeFormat(locale, { year: 'numeric' }),
-      time: new Intl.DateTimeFormat(locale, { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }),
-    }),
-    [locale],
-  );
+  const formats = {
+    day: new Intl.DateTimeFormat(locale, { day: '2-digit' }),
+    month: new Intl.DateTimeFormat(locale, { month: 'short' }),
+    year: new Intl.DateTimeFormat(locale, { year: 'numeric' }),
+    time: new Intl.DateTimeFormat(locale, { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }),
+  };
 
   useEffect(() => {
     const timer = setInterval(() => setNow(new Date()), 1000);

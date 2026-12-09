@@ -7,6 +7,7 @@ import { useTranslations } from 'next-intl';
 import { classNames } from '@/lib/classNames';
 
 import Avatar from './Avatar';
+import LinkLabel from './LinkLabel';
 import styles from './Sidebar.module.scss';
 
 const links = [
@@ -39,7 +40,7 @@ export default function Sidebar() {
                   className={classNames(styles.sidebar__link, isActive && styles['sidebar__link--active'])}
                   aria-current={isActive ? 'page' : undefined}
                 >
-                  {t(`sidebar.${link.key}`)}
+                  <LinkLabel>{t(`sidebar.${link.key}`)}</LinkLabel>
                 </Link>
               </li>
             );

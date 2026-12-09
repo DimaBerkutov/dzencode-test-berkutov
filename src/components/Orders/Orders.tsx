@@ -1,9 +1,11 @@
 'use client';
 
+import dynamic from 'next/dynamic';
 import { useLocale, useTranslations } from 'next-intl';
 import { useState } from 'react';
 
 import DeleteDialog from '@/components/DeleteDialog/DeleteDialog';
+import { useSearchText } from '@/hooks/useSearchText';
 import { classNames } from '@/lib/classNames';
 import { matchesSearch } from '@/lib/search';
 import {
@@ -12,17 +14,17 @@ import {
   useGetOrdersQuery,
   useGetWarehousesQuery,
 } from '@/store/api';
-import { useAppSelector } from '@/store/hooks';
 import { useHydrateApi } from '@/store/useHydrateApi';
 import type { OrderWithProducts } from '@/types/order';
 import type { Product } from '@/types/product';
 import type { Warehouse } from '@/types/warehouse';
 
-import AddOrderDialog from './AddOrderDialog';
-import AddProductDialog from './AddProductDialog';
 import OrderCard from './OrderCard';
 import OrderDetails from './OrderDetails';
 import styles from './Orders.module.scss';
+
+const AddOrderDialog = dynamic(() => import('./AddOrderDialog'), { ssr: false });
+const AddProductDialog = dynamic(() => import('./AddProductDialog'), { ssr: false });
 
 interface OrdersProps {
   orders: OrderWithProducts[];
@@ -40,7 +42,7 @@ export default function Orders({ orders: initialOrders, warehouses: initialWareh
 
   const { data: orders = [] } = useGetOrdersQuery();
   const { data: warehouses = [] } = useGetWarehousesQuery();
-  const searchText = useAppSelector((state) => state.search.text);
+  const searchText = useSearchText();
   const [selectedId, setSelectedId] = useState<number | null>(null);
   const [detailsId, setDetailsId] = useState<number | null>(null);
   const [orderToDelete, setOrderToDelete] = useState<OrderWithProducts | null>(null);

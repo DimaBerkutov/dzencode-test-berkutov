@@ -44,6 +44,7 @@ export default function Avatar() {
           alt={t('avatar.photo')}
           width={96}
           height={96}
+          loading="eager"
           className={classNames(styles.avatar__photo, !photo && styles['avatar__photo--default'])}
         />
         <button
@@ -58,6 +59,7 @@ export default function Avatar() {
           ref={inputRef}
           type="file"
           accept="image/*"
+          aria-label={t('avatar.change')}
           className={styles.avatar__input}
           tabIndex={-1}
           onChange={handleFileChange}

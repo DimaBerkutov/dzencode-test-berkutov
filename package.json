@@ -4,14 +4,14 @@
   "private": true,
   "description": "Inventory SPA: orders and products",
   "engines": {
-    "node": ">=20.9.0"
+    "node": ">=22.9.0"
   },
   "scripts": {
     "dev": "concurrently --names web,socket \"next dev\" \"npm run socket:dev\"",
     "build": "next build",
     "start": "concurrently --names web,socket \"next start\" \"npm run socket\"",
-    "socket": "tsx server/index.ts",
-    "socket:dev": "tsx watch server/index.ts",
+    "socket": "tsx --env-file-if-exists=.env.local server/index.ts",
+    "socket:dev": "tsx watch --env-file-if-exists=.env.local server/index.ts",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "lint:styles": "stylelint \"src/**/*.scss\"",
@@ -20,6 +20,7 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "jest",
     "test:watch": "jest --watch",
+    "analyze": "next analyze --port 4100",
     "check": "npm run typecheck && npm run lint && npm run lint:styles && npm run format:check && npm run test",
     "prepare": "husky"
   },
@@ -46,6 +47,7 @@
     "@types/node": "^22.20.7",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "babel-plugin-react-compiler": "^1.0.0",
     "concurrently": "^10.1.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.4.6",

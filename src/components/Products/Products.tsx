@@ -5,12 +5,12 @@ import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useState } from 'react';
 
 import DeleteDialog from '@/components/DeleteDialog/DeleteDialog';
+import { useSearchText } from '@/hooks/useSearchText';
 import { getProductSetKey, getProductSetName, type ProductSetKey } from '@/lib/groupProducts';
 import { getTextSlug } from '@/lib/localizedText';
 import { matchesSearch } from '@/lib/search';
 import { readStorage, writeStorage } from '@/lib/storage';
 import { useDeleteProductMutation, useGetOrdersQuery, useGetProductsQuery } from '@/store/api';
-import { useAppSelector } from '@/store/hooks';
 import { useHydrateApi } from '@/store/useHydrateApi';
 import type { OrderWithProducts } from '@/types/order';
 import type { Product } from '@/types/product';
@@ -47,7 +47,7 @@ export default function Products({ products: initialProducts, orders: initialOrd
 
   const { data: products = [] } = useGetProductsQuery();
   const { data: orders = [] } = useGetOrdersQuery();
-  const searchText = useAppSelector((state) => state.search.text);
+  const searchText = useSearchText();
   const [productToDelete, setProductToDelete] = useState<Product | null>(null);
   const [deleteProduct] = useDeleteProductMutation();
 

@@ -2,10 +2,10 @@
 
 import { useLocale, useTranslations } from 'next-intl';
 
+import { useSearchText } from '@/hooks/useSearchText';
 import { groupProducts, type ProductSetKey } from '@/lib/groupProducts';
 import { matchesSearch } from '@/lib/search';
 import { useGetProductsQuery } from '@/store/api';
-import { useAppSelector } from '@/store/hooks';
 import { useHydrateApi } from '@/store/useHydrateApi';
 import type { Product } from '@/types/product';
 
@@ -26,7 +26,7 @@ export default function ProductSets({ title, emptyText, setKey, products: initia
   useHydrateApi([{ endpointName: 'getProducts', arg: undefined, value: initialProducts }]);
 
   const { data: products = [] } = useGetProductsQuery();
-  const searchText = useAppSelector((state) => state.search.text);
+  const searchText = useSearchText();
 
   const productSets = groupProducts(products, setKey, locale);
   const visibleSets = productSets.filter((productSet) => matchesSearch(productSet.name, searchText));

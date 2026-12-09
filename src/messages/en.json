@@ -1,6 +1,7 @@
 {
   "metadata": {
     "title": "Inventory",
+    "titleTemplate": "%s · Inventory",
     "description": "Orders and products management"
   },
   "common": {

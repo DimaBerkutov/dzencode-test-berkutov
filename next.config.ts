@@ -10,6 +10,7 @@ const withNextIntl = createNextIntlPlugin();
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  reactCompiler: true,
   sassOptions: {
     loadPaths: [path.join(process.cwd(), 'src/styles')],
   },

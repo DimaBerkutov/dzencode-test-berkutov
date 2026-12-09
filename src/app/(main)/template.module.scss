@@ -1,13 +1,13 @@
 @use 'variables' as *;
 
 .transition {
-  animation: fade-in $transition-base;
+  animation: fade-in $transition-slow;
 }
 
 @keyframes fade-in {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(16px);
   }
 
   to {

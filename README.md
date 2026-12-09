@@ -20,13 +20,14 @@ SPA for managing incoming orders and products (Orders & Products). dZENcode test
 - Redux Toolkit + RTK Query
 - next-intl, jose (JWT), Recharts, React Leaflet
 - Socket.io (separate Node.js server in `server/`)
+- React Compiler (automatic memoization)
 - SCSS with BEM naming
 - Jest + React Testing Library
 - ESLint, Stylelint, Prettier, Husky + lint-staged
 
 ## Requirements
 
-- Node.js 20.9+ (22 or newer recommended)
+- Node.js 22.9+
 - npm 10+
 
 ## Getting started
@@ -88,6 +89,7 @@ npm run start
 | `npm run typecheck`    | run the TypeScript type check                             |
 | `npm run test`         | run unit tests                                            |
 | `npm run test:watch`   | run unit tests in watch mode                              |
+| `npm run analyze`      | analyze the production bundle in the browser (port 4100)  |
 | `npm run check`        | run all checks: types, ESLint, Stylelint, Prettier, tests |
 
 ## Tests
