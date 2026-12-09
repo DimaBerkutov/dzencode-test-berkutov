@@ -1,0 +1,25 @@
+@use 'variables' as *;
+
+.form-dialog {
+  &__title {
+    padding: $space-lg $space-lg $space-md;
+    border-bottom: 1px solid $color-border;
+    font-size: $font-size-lg;
+    font-weight: $font-weight-bold;
+  }
+
+  &__fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-md;
+    max-height: calc(100dvh - 220px);
+    overflow-y: auto;
+    padding: $space-lg;
+  }
+
+  &__error {
+    padding: 0 $space-lg $space-md;
+    font-size: $font-size-sm;
+    color: $color-danger;
+  }
+}

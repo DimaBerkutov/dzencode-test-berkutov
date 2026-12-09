@@ -1,0 +1,59 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xl;
+  align-items: center;
+  height: 100%;
+  padding: $space-xl $space-md;
+  background-color: $color-surface;
+  box-shadow: $shadow-card;
+
+  &__avatar {
+    flex-shrink: 0;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-lg;
+    align-items: center;
+  }
+
+  &__link {
+    display: inline-block;
+    padding-bottom: $space-xs;
+    border-bottom: 3px solid transparent;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-bold;
+    text-transform: uppercase;
+    color: $color-text;
+    transition:
+      color $transition-fast,
+      border-color $transition-fast;
+
+    &:hover {
+      color: $color-accent-dark;
+    }
+
+    &--active {
+      border-bottom-color: $color-accent;
+    }
+  }
+
+  @include media-down(md) {
+    flex-direction: row;
+    padding: $space-md;
+
+    &__avatar {
+      display: none;
+    }
+
+    &__list {
+      flex-flow: row wrap;
+      gap: $space-xs $space-md;
+    }
+  }
+}

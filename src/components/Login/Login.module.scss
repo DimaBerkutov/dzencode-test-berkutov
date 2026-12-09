@@ -1,0 +1,64 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.login {
+  @include flex-center;
+
+  min-height: 100vh;
+  padding: $space-md;
+
+  &__card {
+    @include card;
+
+    display: flex;
+    flex-direction: column;
+    gap: $space-md;
+    width: 100%;
+    max-width: 400px;
+    padding: $space-lg;
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__title {
+    font-size: $font-size-xl;
+    font-weight: $font-weight-bold;
+  }
+
+  &__error {
+    font-size: $font-size-sm;
+    color: $color-danger;
+  }
+
+  &__submit {
+    padding: $space-md $space-xl;
+    border: none;
+    border-radius: $radius-pill;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: $color-text-inverse;
+    background-color: $color-accent;
+    transition: background-color $transition-fast;
+
+    &:hover {
+      background-color: $color-accent-dark;
+    }
+
+    &:disabled {
+      opacity: 0.6;
+      cursor: progress;
+    }
+  }
+
+  &__hint {
+    font-size: $font-size-xs;
+    text-align: center;
+    color: $color-text-muted;
+  }
+}

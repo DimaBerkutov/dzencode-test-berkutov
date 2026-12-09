@@ -1,0 +1,42 @@
+@use 'variables' as *;
+
+.language-switch {
+  display: inline-flex;
+  padding: 2px;
+  border: 1px solid $color-border-dark;
+  border-radius: $radius-pill;
+  background-color: $color-surface;
+
+  &__option {
+    padding: $space-sm $space-md;
+    border: none;
+    border-radius: $radius-pill;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    color: $color-text;
+    background-color: transparent;
+    transition:
+      color $transition-fast,
+      background-color $transition-fast;
+
+    &:hover {
+      color: $color-accent-dark;
+    }
+
+    &[aria-pressed='true'] {
+      color: $color-text-inverse;
+      background-color: $color-accent;
+      cursor: default;
+    }
+
+    &:disabled {
+      cursor: progress;
+    }
+  }
+
+  &--compact &__option {
+    padding: $space-xs $space-sm;
+    font-size: $font-size-xs;
+    text-transform: uppercase;
+  }
+}

@@ -1,0 +1,15 @@
+@use 'variables' as *;
+
+.prices {
+  display: flex;
+  flex-direction: column;
+
+  &__extra {
+    font-size: $font-size-xs;
+    color: $color-text-muted;
+  }
+
+  &__currency {
+    font-size: $font-size-xs;
+  }
+}

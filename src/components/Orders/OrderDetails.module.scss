@@ -1,0 +1,81 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.order-details {
+  position: relative;
+  margin-left: $space-md;
+
+  &__panel {
+    @include card;
+
+    overflow: hidden;
+  }
+
+  &__content {
+    min-width: 380px;
+    padding-top: $space-lg;
+  }
+
+  &__close {
+    @include round-button(32px, $color-surface);
+
+    position: absolute;
+    top: -16px;
+    right: -16px;
+    box-shadow: $shadow-card;
+    color: $color-text-muted;
+
+    @include plus-sign(14px, 2px, 45deg);
+
+    &:hover {
+      color: $color-text;
+    }
+  }
+
+  &__title {
+    padding: 0 $space-lg;
+    font-size: $font-size-lg;
+    font-weight: $font-weight-bold;
+  }
+
+  &__add {
+    display: inline-flex;
+    gap: $space-sm;
+    align-items: center;
+    margin: $space-md $space-lg;
+    padding: 0;
+    border: none;
+    background: none;
+    font-size: $font-size-sm;
+    color: $color-accent-dark;
+  }
+
+  &__add-icon {
+    @include round-button(18px);
+    @include plus-sign(8px);
+
+    position: relative;
+    box-shadow: 0 0 0 3px $color-accent-light;
+  }
+
+  &__list {
+    border-top: 1px solid $color-border;
+  }
+
+  &__empty {
+    padding: $space-md $space-lg $space-lg;
+    color: $color-text-muted;
+  }
+
+  @include media-down(lg) {
+    margin: $space-md 0 0;
+
+    &__content {
+      min-width: 0;
+    }
+
+    &__close {
+      right: $space-sm;
+    }
+  }
+}

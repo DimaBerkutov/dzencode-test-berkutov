@@ -1,16 +1,5 @@
 @use 'variables' as *;
 
-:root {
-  --color-accent: #{$color-accent};
-  --color-accent-dark: #{$color-accent-dark};
-  --color-bg: #{$color-bg};
-  --color-surface: #{$color-surface};
-  --color-border: #{$color-border};
-  --color-text: #{$color-text};
-  --color-text-muted: #{$color-text-muted};
-  --color-danger: #{$color-danger};
-}
-
 *,
 *::before,
 *::after {

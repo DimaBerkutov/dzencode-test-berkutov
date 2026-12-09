@@ -1,13 +1,9 @@
 import { NextResponse } from 'next/server';
 
-import { deleteOrder, getOrderById } from '@/lib/mock-db';
+import { deleteOrder, getOrderById } from '@/lib/server/mockDb';
+import { parseId } from '@/lib/server/parseId';
 
 type Context = { params: Promise<{ id: string }> };
-
-function parseId(value: string): number | null {
-  const id = Number(value);
-  return Number.isInteger(id) && id > 0 ? id : null;
-}
 
 export async function GET(_request: Request, { params }: Context) {
   const id = parseId((await params).id);

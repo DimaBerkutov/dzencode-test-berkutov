@@ -4,13 +4,16 @@
     "serialNumber": 123456789,
     "isNew": 1,
     "status": "free",
-    "photo": "/images/products/monitors.jpg",
-    "title": "Gigabyte Technology G27F 27\" IPS",
+    "photo": "/images/products/monitor.png",
+    "title": "IRBY 27\" IPS QHD",
     "type": "Monitors",
-    "specification": "27 inch",
+    "specification": {
+      "en": "27 inch",
+      "ru": "27 дюймов"
+    },
     "guarantee": {
-      "start": "2017-04-06 00:00:00",
-      "end": "2020-04-06 00:00:00"
+      "start": "2026-04-06 00:00:00",
+      "end": "2029-04-06 00:00:00"
     },
     "price": [
       {
@@ -24,23 +27,29 @@
         "isDefault": 1
       }
     ],
-    "group": "Second floor workstations",
+    "group": {
+      "en": "Second floor workstations",
+      "ru": "Рабочие места на втором этаже"
+    },
     "user": null,
     "orderId": 1,
-    "date": "2017-04-06 10:15:00"
+    "date": "2026-04-06 10:15:00"
   },
   {
     "id": 2,
     "serialNumber": 123456790,
     "isNew": 1,
     "status": "free",
-    "photo": "/images/products/monitors.jpg",
-    "title": "Dell P2419H 24\" IPS",
+    "photo": "/images/products/monitor.png",
+    "title": "IRBY 24\" IPS",
     "type": "Monitors",
-    "specification": "24 inch",
+    "specification": {
+      "en": "24 inch",
+      "ru": "24 дюйма"
+    },
     "guarantee": {
-      "start": "2017-04-06 00:00:00",
-      "end": "2020-04-06 00:00:00"
+      "start": "2026-04-06 00:00:00",
+      "end": "2029-04-06 00:00:00"
     },
     "price": [
       {
@@ -54,23 +63,29 @@
         "isDefault": 1
       }
     ],
-    "group": "Second floor workstations",
+    "group": {
+      "en": "Second floor workstations",
+      "ru": "Рабочие места на втором этаже"
+    },
     "user": null,
     "orderId": 1,
-    "date": "2017-04-06 10:15:00"
+    "date": "2026-04-06 10:15:00"
   },
   {
     "id": 3,
     "serialNumber": 123456791,
     "isNew": 0,
     "status": "repair",
-    "photo": "/images/products/monitors.jpg",
-    "title": "Dell P2419H 24\" IPS",
+    "photo": "/images/products/monitor.png",
+    "title": "IRBY 24\" IPS",
     "type": "Monitors",
-    "specification": "24 inch",
+    "specification": {
+      "en": "24 inch",
+      "ru": "24 дюйма"
+    },
     "guarantee": {
-      "start": "2017-04-06 00:00:00",
-      "end": "2020-04-06 00:00:00"
+      "start": "2026-04-06 00:00:00",
+      "end": "2029-04-06 00:00:00"
     },
     "price": [
       {
@@ -84,23 +99,29 @@
         "isDefault": 1
       }
     ],
-    "group": null,
+    "group": {
+      "en": "Second floor workstations",
+      "ru": "Рабочие места на втором этаже"
+    },
     "user": "Alexander Khristorozhdestvensky",
     "orderId": 1,
-    "date": "2017-04-06 10:15:00"
+    "date": "2026-04-06 10:15:00"
   },
   {
     "id": 4,
     "serialNumber": 123456792,
     "isNew": 1,
     "status": "free",
-    "photo": "/images/products/monitors.jpg",
-    "title": "Samsung S27R350 27\" IPS",
+    "photo": "/images/products/monitor.png",
+    "title": "IRBY 27\" IPS",
     "type": "Monitors",
-    "specification": "27 inch",
+    "specification": {
+      "en": "27 inch",
+      "ru": "27 дюймов"
+    },
     "guarantee": {
-      "start": "2017-04-06 00:00:00",
-      "end": "2019-04-06 00:00:00"
+      "start": "2026-04-06 00:00:00",
+      "end": "2028-04-06 00:00:00"
     },
     "price": [
       {
@@ -114,23 +135,29 @@
         "isDefault": 1
       }
     ],
-    "group": "Design team",
+    "group": {
+      "en": "Design team",
+      "ru": "Команда дизайнеров"
+    },
     "user": null,
     "orderId": 1,
-    "date": "2017-04-06 10:15:00"
+    "date": "2026-04-06 10:15:00"
   },
   {
     "id": 5,
     "serialNumber": 223456789,
     "isNew": 1,
     "status": "free",
-    "photo": "/images/products/laptops.jpg",
-    "title": "Lenovo ThinkPad T470 14\"",
+    "photo": "/images/products/laptop.webp",
+    "title": "HP 15-fd0 15.6\" Core i7",
     "type": "Laptops",
-    "specification": "14 inch",
+    "specification": {
+      "en": "15.6 inch",
+      "ru": "15,6 дюйма"
+    },
     "guarantee": {
-      "start": "2017-06-29 00:00:00",
-      "end": "2020-06-29 00:00:00"
+      "start": "2026-06-29 00:00:00",
+      "end": "2029-06-29 00:00:00"
     },
     "price": [
       {
@@ -144,23 +171,29 @@
         "isDefault": 1
       }
     ],
-    "group": "Sales department",
+    "group": {
+      "en": "Sales department",
+      "ru": "Отдел продаж"
+    },
     "user": "Olena Kovalenko",
     "orderId": 2,
-    "date": "2017-06-29 12:09:33"
+    "date": "2026-06-29 12:09:33"
   },
   {
     "id": 6,
     "serialNumber": 223456790,
     "isNew": 1,
     "status": "free",
-    "photo": "/images/products/laptops.jpg",
-    "title": "Lenovo ThinkPad T470 14\"",
+    "photo": "/images/products/laptop.webp",
+    "title": "HP 15-fd0 15.6\" Core i7",
     "type": "Laptops",
-    "specification": "14 inch",
+    "specification": {
+      "en": "15.6 inch",
+      "ru": "15,6 дюйма"
+    },
     "guarantee": {
-      "start": "2017-06-29 00:00:00",
-      "end": "2020-06-29 00:00:00"
+      "start": "2026-06-29 00:00:00",
+      "end": "2029-06-29 00:00:00"
     },
     "price": [
       {
@@ -174,23 +207,29 @@
         "isDefault": 1
       }
     ],
-    "group": "Sales department",
+    "group": {
+      "en": "Sales department",
+      "ru": "Отдел продаж"
+    },
     "user": "Ivan Petrenko",
     "orderId": 2,
-    "date": "2017-06-29 12:09:33"
+    "date": "2026-06-29 12:09:33"
   },
   {
     "id": 7,
     "serialNumber": 223456791,
     "isNew": 0,
     "status": "repair",
-    "photo": "/images/products/laptops.jpg",
-    "title": "HP ProBook 450 G4 15.6\"",
+    "photo": "/images/products/laptop.webp",
+    "title": "HP 15-fd0 15.6\" Core i3",
     "type": "Laptops",
-    "specification": "15.6 inch",
+    "specification": {
+      "en": "15.6 inch",
+      "ru": "15,6 дюйма"
+    },
     "guarantee": {
-      "start": "2017-06-29 00:00:00",
-      "end": "2019-06-29 00:00:00"
+      "start": "2026-06-29 00:00:00",
+      "end": "2028-06-29 00:00:00"
     },
     "price": [
       {
@@ -204,23 +243,29 @@
         "isDefault": 1
       }
     ],
-    "group": "Sales department",
+    "group": {
+      "en": "Sales department",
+      "ru": "Отдел продаж"
+    },
     "user": null,
     "orderId": 2,
-    "date": "2017-06-29 12:09:33"
+    "date": "2026-06-29 12:09:33"
   },
   {
     "id": 8,
     "serialNumber": 323456789,
     "isNew": 1,
     "status": "free",
-    "photo": "/images/products/phones.jpg",
-    "title": "Samsung Galaxy A5 (2017)",
+    "photo": "/images/products/phone.avif",
+    "title": "Samsung Galaxy A55",
     "type": "Phones",
-    "specification": "32 GB",
+    "specification": {
+      "en": "128 GB",
+      "ru": "128 ГБ"
+    },
     "guarantee": {
-      "start": "2017-09-06 00:00:00",
-      "end": "2018-09-06 00:00:00"
+      "start": "2026-09-06 00:00:00",
+      "end": "2027-09-06 00:00:00"
     },
     "price": [
       {
@@ -234,23 +279,29 @@
         "isDefault": 1
       }
     ],
-    "group": "Support team",
+    "group": {
+      "en": "Support team",
+      "ru": "Служба поддержки"
+    },
     "user": "Maria Shevchenko",
     "orderId": 3,
-    "date": "2017-09-06 09:40:12"
+    "date": "2026-09-06 09:40:12"
   },
   {
     "id": 9,
     "serialNumber": 323456790,
     "isNew": 1,
     "status": "free",
-    "photo": "/images/products/phones.jpg",
-    "title": "Samsung Galaxy A5 (2017)",
+    "photo": "/images/products/phone.avif",
+    "title": "Samsung Galaxy A55",
     "type": "Phones",
-    "specification": "32 GB",
+    "specification": {
+      "en": "128 GB",
+      "ru": "128 ГБ"
+    },
     "guarantee": {
-      "start": "2017-09-06 00:00:00",
-      "end": "2018-09-06 00:00:00"
+      "start": "2026-09-06 00:00:00",
+      "end": "2027-09-06 00:00:00"
     },
     "price": [
       {
@@ -264,23 +315,29 @@
         "isDefault": 1
       }
     ],
-    "group": "Support team",
+    "group": {
+      "en": "Support team",
+      "ru": "Служба поддержки"
+    },
     "user": null,
     "orderId": 3,
-    "date": "2017-09-06 09:40:12"
+    "date": "2026-09-06 09:40:12"
   },
   {
     "id": 10,
     "serialNumber": 323456791,
     "isNew": 0,
     "status": "repair",
-    "photo": "/images/products/phones.jpg",
-    "title": "Apple iPhone 7",
+    "photo": "/images/products/phone.avif",
+    "title": "Apple iPhone 15",
     "type": "Phones",
-    "specification": "128 GB",
+    "specification": {
+      "en": "128 GB",
+      "ru": "128 ГБ"
+    },
     "guarantee": {
-      "start": "2017-09-06 00:00:00",
-      "end": "2018-09-06 00:00:00"
+      "start": "2026-09-06 00:00:00",
+      "end": "2027-09-06 00:00:00"
     },
     "price": [
       {
@@ -297,20 +354,23 @@
     "group": null,
     "user": null,
     "orderId": 3,
-    "date": "2017-09-06 09:40:12"
+    "date": "2026-09-06 09:40:12"
   },
   {
     "id": 11,
     "serialNumber": 123456793,
     "isNew": 1,
     "status": "free",
-    "photo": "/images/products/monitors.jpg",
-    "title": "LG UltraWide 34WK650-W 34\" IPS FreeSync HDR10",
+    "photo": "/images/products/monitor.png",
+    "title": "IRBY 34\" IPS UltraWide",
     "type": "Monitors",
-    "specification": "34 inch",
+    "specification": {
+      "en": "34 inch",
+      "ru": "34 дюйма"
+    },
     "guarantee": {
-      "start": "2017-10-12 00:00:00",
-      "end": "2020-10-12 00:00:00"
+      "start": "2026-10-12 00:00:00",
+      "end": "2029-10-12 00:00:00"
     },
     "price": [
       {
@@ -324,23 +384,29 @@
         "isDefault": 1
       }
     ],
-    "group": "Warehouse and logistics department",
+    "group": {
+      "en": "Logistics department",
+      "ru": "Отдел логистики"
+    },
     "user": null,
     "orderId": 4,
-    "date": "2017-10-12 16:20:45"
+    "date": "2026-10-12 16:20:45"
   },
   {
     "id": 12,
     "serialNumber": 123456794,
     "isNew": 0,
     "status": "repair",
-    "photo": "/images/products/monitors.jpg",
-    "title": "LG UltraWide 34WK650-W 34\" IPS FreeSync HDR10",
+    "photo": "/images/products/monitor.png",
+    "title": "IRBY 34\" IPS UltraWide",
     "type": "Monitors",
-    "specification": "34 inch",
+    "specification": {
+      "en": "34 inch",
+      "ru": "34 дюйма"
+    },
     "guarantee": {
-      "start": "2017-10-12 00:00:00",
-      "end": "2020-10-12 00:00:00"
+      "start": "2026-10-12 00:00:00",
+      "end": "2029-10-12 00:00:00"
     },
     "price": [
       {
@@ -354,23 +420,29 @@
         "isDefault": 1
       }
     ],
-    "group": "Warehouse and logistics department",
+    "group": {
+      "en": "Logistics department",
+      "ru": "Отдел логистики"
+    },
     "user": null,
     "orderId": 4,
-    "date": "2017-10-12 16:20:45"
+    "date": "2026-10-12 16:20:45"
   },
   {
     "id": 13,
     "serialNumber": 223456792,
     "isNew": 1,
     "status": "free",
-    "photo": "/images/products/laptops.jpg",
-    "title": "Dell Latitude 5480 14\"",
+    "photo": "/images/products/laptop.webp",
+    "title": "HP 15-fd0 15.6\" Core i5",
     "type": "Laptops",
-    "specification": "14 inch",
+    "specification": {
+      "en": "15.6 inch",
+      "ru": "15,6 дюйма"
+    },
     "guarantee": {
-      "start": "2017-10-12 00:00:00",
-      "end": "2020-10-12 00:00:00"
+      "start": "2026-10-12 00:00:00",
+      "end": "2029-10-12 00:00:00"
     },
     "price": [
       {
@@ -387,6 +459,6 @@
     "group": null,
     "user": "Alexander Khristorozhdestvensky",
     "orderId": 4,
-    "date": "2017-10-12 16:20:45"
+    "date": "2026-10-12 16:20:45"
   }
 ]

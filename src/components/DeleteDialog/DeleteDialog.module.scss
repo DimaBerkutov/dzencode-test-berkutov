@@ -1,0 +1,15 @@
+@use 'variables' as *;
+
+.delete-dialog {
+  &__title {
+    padding: $space-lg $space-lg $space-md;
+    font-size: $font-size-lg;
+    font-weight: $font-weight-bold;
+  }
+
+  &__list {
+    max-height: 240px;
+    overflow-y: auto;
+    border-top: 1px solid $color-border;
+  }
+}

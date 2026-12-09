@@ -5,14 +5,7 @@ $breakpoints: (
   sm: $breakpoint-sm,
   md: $breakpoint-md,
   lg: $breakpoint-lg,
-  xl: $breakpoint-xl,
 );
-
-@mixin media-up($size) {
-  @media (min-width: map.get($breakpoints, $size)) {
-    @content;
-  }
-}
 
 @mixin media-down($size) {
   @media (max-width: (map.get($breakpoints, $size) - 1px)) {
@@ -47,6 +40,25 @@ $breakpoints: (
   transition: background-color $transition-fast;
 }
 
+@mixin plus-sign($size, $thickness: 2px, $angle: 0deg) {
+  &::before,
+  &::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: $size;
+    height: $thickness;
+    border-radius: $thickness;
+    background-color: currentcolor;
+    content: '';
+    transform: translate(-50%, -50%) rotate($angle);
+  }
+
+  &::after {
+    transform: translate(-50%, -50%) rotate($angle + 90deg);
+  }
+}
+
 @mixin text-ellipsis {
   overflow: hidden;
   text-overflow: ellipsis;
@@ -62,4 +74,33 @@ $breakpoints: (
   overflow: hidden;
   clip-path: inset(50%);
   border: 0;
+}
+
+@mixin field-control {
+  height: 32px;
+  padding: 0 $space-sm;
+  border: 1px solid $color-border;
+  border-radius: $radius-sm;
+  background-color: $color-surface;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  transition: border-color $transition-fast;
+
+  &:focus-visible {
+    border-color: $color-border-dark;
+    outline: none;
+  }
+}
+
+@mixin select-arrow {
+  padding-right: $space-sm * 2 + 10px;
+  background: $color-surface
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Cpath fill='%232d3a40' transform='rotate(90 512 512)' d='M338.752 104.704a64 64 0 000 90.496l316.8 316.8-316.8 316.8a64 64 0 0090.496 90.496l362.048-362.048a64 64 0 000-90.496L429.248 104.704a64 64 0 00-90.496 0z'/%3E%3C/svg%3E")
+    no-repeat right $space-sm center / 10px;
+  appearance: none;
+}
+
+@mixin select-control {
+  @include field-control;
+  @include select-arrow;
 }

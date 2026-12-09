@@ -1,0 +1,29 @@
+@use 'variables' as *;
+
+.warehouse-map {
+  flex: 1;
+  min-height: 300px;
+  border-radius: $radius-sm;
+  font-family: inherit;
+
+  &__marker {
+    fill: $color-accent;
+    fill-opacity: 0.85;
+    stroke: $color-surface;
+    stroke-width: 2px;
+  }
+
+  &__name {
+    font-weight: $font-weight-bold;
+  }
+
+  &__orders {
+    margin: $space-xs 0;
+    padding-left: $space-md;
+    list-style: disc;
+  }
+
+  &__count {
+    color: $color-text-muted;
+  }
+}

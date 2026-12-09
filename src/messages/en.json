@@ -3,11 +3,157 @@
     "title": "Inventory",
     "description": "Orders and products management"
   },
-  "orders": {
-    "title": "Orders"
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "logo": "Inventory",
+    "notFound": "Nothing found",
+    "none": "—",
+    "titleWithCount": "{title} / {count}",
+    "products": "{count, plural, one {Product} other {Products}}",
+    "serialNumber": "SN-{value}",
+    "currency": {
+      "USD": "$",
+      "UAH": "UAH"
+    },
+    "status": {
+      "free": "Available",
+      "repair": "In repair"
+    },
+    "statusCount": "{count} {status}"
   },
-  "summary": {
+  "header": {
+    "search": "Search",
+    "today": "Today",
+    "date": "{day} {month}, {year}"
+  },
+  "sidebar": {
+    "navigation": "Main navigation",
     "orders": "Orders",
-    "products": "Products"
+    "groups": "Groups",
+    "products": "Products",
+    "users": "Users",
+    "statistics": "Statistics",
+    "settings": "Settings"
+  },
+  "avatar": {
+    "photo": "User photo",
+    "change": "Change photo",
+    "error": "Could not load this image"
+  },
+  "language": {
+    "label": "Interface language",
+    "en": "English",
+    "ru": "Русский"
+  },
+  "login": {
+    "title": "Sign in",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "demoHint": "Demo access: manager@inventory.test / Inventory2026"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist or has been moved.",
+    "link": "Go to orders"
+  },
+  "orders": {
+    "title": "Orders",
+    "add": "Add order",
+    "empty": "No orders yet",
+    "delete": "Delete order",
+    "deleteQuestion": "Are you sure you want to delete this order?",
+    "addProduct": "Add product",
+    "noProducts": "This order has no products",
+    "form": {
+      "title": "New order",
+      "name": "Title",
+      "warehouse": "Warehouse",
+      "description": "Description"
+    }
+  },
+  "groups": {
+    "title": "Groups",
+    "empty": "No groups yet"
+  },
+  "users": {
+    "title": "Users",
+    "empty": "No users yet"
+  },
+  "products": {
+    "title": "Products",
+    "type": "Type:",
+    "specification": "Specification:",
+    "allTypes": "All",
+    "allSpecifications": "All",
+    "empty": "No products yet",
+    "guaranteeFrom": "from",
+    "guaranteeTo": "to",
+    "condition": {
+      "new": "New",
+      "used": "Used"
+    },
+    "delete": "Delete product",
+    "deleteQuestion": "Are you sure you want to delete this product?",
+    "form": {
+      "title": "New product",
+      "name": "Title",
+      "serialNumber": "Serial number",
+      "type": "Type",
+      "specification": "Specification",
+      "status": "Status",
+      "condition": "Condition",
+      "price": "Price, $",
+      "guaranteeStart": "Guarantee from",
+      "guaranteeEnd": "Guarantee to",
+      "group": "Group",
+      "user": "User"
+    },
+    "group": "Group:",
+    "user": "User:",
+    "removeFilter": "Remove filter: {value}"
+  },
+  "productTypes": {
+    "Monitors": "Monitors",
+    "Laptops": "Laptops",
+    "Phones": "Phones"
+  },
+  "statistics": {
+    "title": "Statistics",
+    "orders": "Orders",
+    "products": "Products",
+    "totalValue": "Total value",
+    "productsByType": "Products by type",
+    "productsByTypeHint": "Number of products of each type, split by status",
+    "warehouses": "Warehouses",
+    "warehousesHint": "Where orders were received",
+    "productsInWarehouse": "Products: {count}",
+    "table": "Show as table",
+    "type": "Type",
+    "loading": "Loading…"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "languageHint": "The interface language is saved in this browser",
+    "account": "Account",
+    "logout": "Sign out"
+  },
+  "forms": {
+    "save": "Save",
+    "errors": {
+      "required": "Fill in this field",
+      "tooLong": "The text is too long",
+      "positiveNumber": "Enter a number greater than zero",
+      "invalidOption": "Choose one of the options",
+      "invalidDate": "Enter a valid date",
+      "dateOrder": "Must be later than the start date",
+      "serialTaken": "This serial number is already in use",
+      "invalidEmail": "Enter a valid email",
+      "invalidCredentials": "Wrong email or password",
+      "submitFailed": "Could not save. Please try again"
+    }
   }
 }

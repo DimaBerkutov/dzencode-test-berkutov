@@ -1,0 +1,36 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.layout {
+  display: grid;
+  grid-template-columns: $sidebar-width 1fr;
+  grid-template-rows: $header-height 1fr;
+  min-height: 100vh;
+
+  &__header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    grid-column: 1 / -1;
+  }
+
+  &__sidebar {
+    position: sticky;
+    top: $header-height;
+    height: calc(100vh - #{$header-height});
+  }
+
+  &__content {
+    min-width: 0;
+  }
+
+  @include media-down(md) {
+    grid-template-columns: 1fr;
+    grid-template-rows: $header-height auto 1fr;
+
+    &__sidebar {
+      position: static;
+      height: auto;
+    }
+  }
+}

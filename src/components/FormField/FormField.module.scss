@@ -1,0 +1,44 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.field {
+  display: flex;
+  flex: 1 1 240px;
+  flex-direction: column;
+  gap: $space-xs;
+  min-width: 0;
+
+  &--wide {
+    flex-basis: 100%;
+  }
+
+  &__label {
+    font-size: $font-size-xs;
+    color: $color-text-muted;
+  }
+
+  &__control {
+    @include field-control;
+
+    &--select {
+      @include select-arrow;
+    }
+
+    &--textarea {
+      height: 96px;
+      padding-block: $space-sm;
+      overflow-y: auto;
+      resize: none;
+    }
+
+    &--invalid,
+    &--invalid:focus-visible {
+      border-color: $color-danger;
+    }
+  }
+
+  &__error {
+    font-size: $font-size-xs;
+    color: $color-danger;
+  }
+}

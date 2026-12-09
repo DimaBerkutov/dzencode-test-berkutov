@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": {
+      "en": "Kyiv, Khreshchatyk Street",
+      "ru": "Киев, улица Крещатик"
+    },
+    "lat": 50.445,
+    "lng": 30.5204
+  },
+  {
+    "id": 2,
+    "name": {
+      "en": "Kyiv, Maidan Nezalezhnosti",
+      "ru": "Киев, Майдан Независимости"
+    },
+    "lat": 50.4501,
+    "lng": 30.5234
+  },
+  {
+    "id": 3,
+    "name": {
+      "en": "Dnipro, Heroiv Maidanu Square",
+      "ru": "Днепр, площадь Героев Майдана"
+    },
+    "lat": 48.4647,
+    "lng": 35.0462
+  },
+  {
+    "id": 4,
+    "name": {
+      "en": "Lviv, Rynok Square",
+      "ru": "Львов, площадь Рынок"
+    },
+    "lat": 49.8419,
+    "lng": 24.0315
+  }
+]

@@ -1,0 +1,101 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.product-set {
+  @include card;
+
+  position: relative;
+  display: flex;
+  gap: $space-sm $space-lg;
+  align-items: center;
+  min-height: 72px;
+  padding: $space-sm $space-lg;
+  transition: box-shadow $transition-fast;
+
+  &:hover {
+    box-shadow: $shadow-popup;
+  }
+
+  &:hover &__name {
+    color: $color-text;
+  }
+
+  &__name {
+    @include text-ellipsis;
+
+    flex: 1 1 0;
+    min-width: 0;
+    padding-block: $space-xs;
+    font-size: $font-size-lg;
+    color: $color-text-muted;
+    text-decoration: underline;
+    text-decoration-color: $color-border-dark;
+    text-underline-offset: 6px;
+    transition: color $transition-fast;
+
+    &::after {
+      position: absolute;
+      inset: 0;
+      content: '';
+    }
+  }
+
+  &__icon {
+    @include flex-center;
+
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border: 1px solid $color-border-dark;
+    border-radius: $radius-round;
+  }
+
+  &__count {
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    width: 76px;
+    font-size: $font-size-lg;
+    line-height: 1.2;
+  }
+
+  &__label {
+    font-size: $font-size-xs;
+    line-height: 1.4;
+    color: $color-text-muted;
+  }
+
+  &__statuses {
+    flex: none;
+    width: 130px;
+    font-size: $font-size-sm;
+  }
+
+  &__status {
+    display: flex;
+    gap: $space-sm;
+    align-items: center;
+  }
+
+  &__totals {
+    flex: none;
+    width: 150px;
+  }
+}
+
+@container product-sets (width < 640px) {
+  .product-set {
+    flex-wrap: wrap;
+    padding: $space-md;
+
+    &__name {
+      flex-basis: 100%;
+    }
+
+    &__statuses,
+    &__totals {
+      flex: 1 1 auto;
+      width: auto;
+    }
+  }
+}

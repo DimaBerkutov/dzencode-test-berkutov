@@ -3,11 +3,157 @@
     "title": "Inventory",
     "description": "Учёт приходов и продуктов"
   },
-  "orders": {
-    "title": "Приходы"
+  "common": {
+    "close": "Закрыть",
+    "cancel": "Отменить",
+    "delete": "Удалить",
+    "logo": "Inventory",
+    "notFound": "Ничего не найдено",
+    "none": "—",
+    "titleWithCount": "{title} / {count}",
+    "products": "{count, plural, one {Продукт} few {Продукта} many {Продуктов} other {Продукта}}",
+    "serialNumber": "SN-{value}",
+    "currency": {
+      "USD": "$",
+      "UAH": "UAH"
+    },
+    "status": {
+      "free": "Свободен",
+      "repair": "В ремонте"
+    },
+    "statusCount": "{count} {status}"
   },
-  "summary": {
+  "header": {
+    "search": "Поиск",
+    "today": "Сегодня",
+    "date": "{day} {month} {year}"
+  },
+  "sidebar": {
+    "navigation": "Главное меню",
+    "orders": "Приход",
+    "groups": "Группы",
+    "products": "Продукты",
+    "users": "Пользователи",
+    "statistics": "Статистика",
+    "settings": "Настройки"
+  },
+  "avatar": {
+    "photo": "Фото пользователя",
+    "change": "Сменить фото",
+    "error": "Не удалось загрузить это изображение"
+  },
+  "language": {
+    "label": "Язык интерфейса",
+    "en": "English",
+    "ru": "Русский"
+  },
+  "login": {
+    "title": "Вход",
+    "email": "Email",
+    "password": "Пароль",
+    "submit": "Войти",
+    "demoHint": "Демо-доступ: manager@inventory.test / Inventory2026"
+  },
+  "notFound": {
+    "title": "Страница не найдена",
+    "text": "Такой страницы нет или она была перемещена.",
+    "link": "Перейти к заказам"
+  },
+  "orders": {
+    "title": "Приходы",
+    "add": "Добавить приход",
+    "empty": "Приходов пока нет",
+    "delete": "Удалить приход",
+    "deleteQuestion": "Вы уверены, что хотите удалить этот приход?",
+    "addProduct": "Добавить продукт",
+    "noProducts": "В этом приходе нет продуктов",
+    "form": {
+      "title": "Новый приход",
+      "name": "Название",
+      "warehouse": "Склад",
+      "description": "Описание"
+    }
+  },
+  "groups": {
+    "title": "Группы",
+    "empty": "Групп пока нет"
+  },
+  "users": {
+    "title": "Пользователи",
+    "empty": "Пользователей пока нет"
+  },
+  "products": {
+    "title": "Продукты",
+    "type": "Тип:",
+    "specification": "Спецификация:",
+    "allTypes": "Все",
+    "allSpecifications": "Все",
+    "empty": "Продуктов пока нет",
+    "guaranteeFrom": "с",
+    "guaranteeTo": "по",
+    "condition": {
+      "new": "Новый",
+      "used": "Б / У"
+    },
+    "delete": "Удалить продукт",
+    "deleteQuestion": "Вы уверены, что хотите удалить этот продукт?",
+    "form": {
+      "title": "Новый продукт",
+      "name": "Название",
+      "serialNumber": "Серийный номер",
+      "type": "Тип",
+      "specification": "Спецификация",
+      "status": "Статус",
+      "condition": "Состояние",
+      "price": "Цена, $",
+      "guaranteeStart": "Гарантия с",
+      "guaranteeEnd": "Гарантия по",
+      "group": "Группа",
+      "user": "Пользователь"
+    },
+    "group": "Группа:",
+    "user": "Пользователь:",
+    "removeFilter": "Убрать фильтр: {value}"
+  },
+  "productTypes": {
+    "Monitors": "Мониторы",
+    "Laptops": "Ноутбуки",
+    "Phones": "Телефоны"
+  },
+  "statistics": {
+    "title": "Статистика",
     "orders": "Приходы",
-    "products": "Продукты"
+    "products": "Продукты",
+    "totalValue": "Общая стоимость",
+    "productsByType": "Продукты по типам",
+    "productsByTypeHint": "Сколько продуктов каждого типа, по статусам",
+    "warehouses": "Склады",
+    "warehousesHint": "Где принимали приходы",
+    "productsInWarehouse": "Продуктов: {count}",
+    "table": "Показать таблицей",
+    "type": "Тип",
+    "loading": "Загрузка…"
+  },
+  "settings": {
+    "title": "Настройки",
+    "language": "Язык",
+    "languageHint": "Язык интерфейса сохраняется в этом браузере",
+    "account": "Аккаунт",
+    "logout": "Выйти"
+  },
+  "forms": {
+    "save": "Сохранить",
+    "errors": {
+      "required": "Заполните это поле",
+      "tooLong": "Слишком длинный текст",
+      "positiveNumber": "Введите число больше нуля",
+      "invalidOption": "Выберите один из вариантов",
+      "invalidDate": "Введите правильную дату",
+      "dateOrder": "Должна быть позже даты начала",
+      "serialTaken": "Этот серийный номер уже занят",
+      "invalidEmail": "Введите правильный email",
+      "invalidCredentials": "Неверный email или пароль",
+      "submitFailed": "Не удалось сохранить. Попробуйте ещё раз"
+    }
   }
 }

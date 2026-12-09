@@ -1,0 +1,82 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.modal {
+  width: min(790px, calc(100% - #{$space-xl}));
+  max-width: none;
+  padding: 0;
+  overflow: visible;
+  border: none;
+  border-radius: $radius-sm;
+  background: none;
+  box-shadow: $shadow-popup;
+
+  &::backdrop {
+    background-color: $color-overlay;
+  }
+
+  &[open] {
+    animation: modal-in $transition-base;
+  }
+
+  &[open]::backdrop {
+    animation: backdrop-in $transition-base;
+  }
+
+  &__body {
+    overflow: hidden;
+    border-radius: $radius-sm;
+    background-color: $color-surface;
+  }
+
+  &__close {
+    @include round-button(32px, $color-surface);
+
+    position: absolute;
+    top: -16px;
+    right: -16px;
+    box-shadow: $shadow-card;
+    color: $color-text-muted;
+
+    @include plus-sign(14px, 2px, 45deg);
+
+    &:hover {
+      color: $color-text;
+    }
+  }
+
+  @include media-down(md) {
+    &__close {
+      right: $space-sm;
+    }
+  }
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes backdrop-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .modal[open],
+  .modal[open]::backdrop {
+    animation: none;
+  }
+}

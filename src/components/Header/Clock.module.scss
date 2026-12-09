@@ -1,0 +1,28 @@
+@use 'variables' as *;
+
+.clock {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-xs $space-md;
+  font-size: $font-size-sm;
+  color: $color-text;
+
+  &__today {
+    flex-basis: 100%;
+  }
+
+  &__date {
+    font-weight: $font-weight-semibold;
+    text-transform: uppercase;
+  }
+
+  &__time {
+    display: flex;
+    gap: $space-sm;
+    align-items: center;
+  }
+
+  &__icon {
+    color: $color-accent;
+  }
+}

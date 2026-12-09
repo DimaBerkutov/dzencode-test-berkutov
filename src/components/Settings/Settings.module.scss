@@ -1,0 +1,52 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.settings {
+  padding: $space-xl;
+
+  &__title {
+    margin-bottom: $space-xl;
+    font-size: $font-size-xl;
+    font-weight: $font-weight-bold;
+  }
+
+  &__panels {
+    display: flex;
+    flex-direction: column;
+    gap: $space-md;
+    max-width: 560px;
+  }
+
+  &__panel {
+    @include card;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: $space-lg;
+  }
+
+  &__panel-title {
+    font-size: $font-size-lg;
+    font-weight: $font-weight-bold;
+  }
+
+  &__user {
+    margin-top: $space-sm;
+    font-weight: $font-weight-semibold;
+  }
+
+  &__hint {
+    margin-bottom: $space-md;
+    font-size: $font-size-sm;
+    color: $color-text-muted;
+  }
+
+  @include media-down(lg) {
+    padding: $space-lg $space-md;
+
+    &__panel {
+      padding: $space-md;
+    }
+  }
+}

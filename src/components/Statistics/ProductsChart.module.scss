@@ -1,0 +1,52 @@
+@use 'variables' as *;
+
+.products-chart {
+  --chart-free: #{$color-status-free};
+  --chart-repair: #{$color-status-repair};
+  --chart-free-label: #{$color-text};
+  --chart-repair-label: #{$color-text-inverse};
+  --chart-surface: #{$color-surface};
+  --chart-grid: #{$color-border};
+  --chart-text: #{$color-text-muted};
+  --chart-cursor: #{$color-bg};
+  --chart-tooltip-text: #{$color-text};
+
+  font-size: $font-size-sm;
+
+  &__legend {
+    color: $color-text;
+  }
+
+  &__plot {
+    height: 300px;
+  }
+
+  &__details {
+    margin-top: $space-md;
+  }
+
+  &__summary {
+    font-size: $font-size-sm;
+    color: $color-text-muted;
+    cursor: pointer;
+  }
+
+  &__table {
+    width: 100%;
+    margin-top: $space-sm;
+    border-collapse: collapse;
+
+    th,
+    td {
+      padding: $space-xs $space-sm;
+      border-bottom: 1px solid $color-border;
+      text-align: left;
+    }
+
+    thead th {
+      font-size: $font-size-xs;
+      font-weight: $font-weight-regular;
+      color: $color-text-muted;
+    }
+  }
+}

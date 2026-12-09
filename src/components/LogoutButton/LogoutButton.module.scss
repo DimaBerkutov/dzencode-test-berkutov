@@ -1,0 +1,24 @@
+@use 'variables' as *;
+
+.logout-button {
+  padding: $space-sm $space-lg;
+  border: 1px solid $color-danger;
+  border-radius: $radius-pill;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-danger;
+  background-color: transparent;
+  transition:
+    color $transition-fast,
+    background-color $transition-fast;
+
+  &:hover {
+    color: $color-text-inverse;
+    background-color: $color-danger;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: progress;
+  }
+}

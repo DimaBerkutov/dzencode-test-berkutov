@@ -1,0 +1,38 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.header {
+  display: flex;
+  gap: $space-xl;
+  align-items: center;
+  height: 100%;
+  padding: 0 $space-xl 0 $sidebar-width;
+  background-color: $color-surface;
+  box-shadow: $shadow-card;
+
+  &__search {
+    flex: 1;
+    min-width: 0;
+    max-width: 410px;
+  }
+
+  &__clock {
+    flex-shrink: 0;
+    margin-left: auto;
+  }
+
+  &__language {
+    flex-shrink: 0;
+  }
+
+  @include media-down(md) {
+    gap: $space-md;
+    padding: 0 $space-md;
+  }
+
+  @include media-down(sm) {
+    &__language {
+      display: none;
+    }
+  }
+}

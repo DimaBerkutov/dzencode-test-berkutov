@@ -1,0 +1,66 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.order-product {
+  display: flex;
+  gap: $space-md;
+  align-items: center;
+  padding: $space-sm $space-lg;
+  border-bottom: 1px solid $color-border;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &__photo {
+    flex-shrink: 0;
+    width: 60px;
+    height: 40px;
+    object-fit: contain;
+  }
+
+  &__info {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__title {
+    @include text-ellipsis;
+
+    text-decoration: underline;
+    text-decoration-color: $color-border-dark;
+    text-underline-offset: 4px;
+  }
+
+  &__serial {
+    font-size: $font-size-xs;
+    color: $color-text-muted;
+  }
+
+  &__status {
+    width: 90px;
+    font-size: $font-size-sm;
+  }
+
+  &__delete {
+    flex-shrink: 0;
+    padding: $space-xs;
+    border: none;
+    background: none;
+    color: $color-text-muted;
+    transition: color $transition-fast;
+
+    &:hover {
+      color: $color-danger;
+    }
+  }
+
+  @include media-down(md) {
+    padding: $space-sm $space-md;
+
+    &__photo,
+    &__status {
+      display: none;
+    }
+  }
+}

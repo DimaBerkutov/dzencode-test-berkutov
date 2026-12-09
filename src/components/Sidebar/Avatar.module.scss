@@ -1,0 +1,56 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.avatar {
+  display: flex;
+  flex-direction: column;
+  gap: $space-sm;
+  align-items: center;
+
+  &__frame {
+    position: relative;
+  }
+
+  &__photo {
+    width: 96px;
+    height: 96px;
+    border-radius: $radius-round;
+    object-fit: cover;
+
+    &--default {
+      background-color: $color-border;
+    }
+  }
+
+  &__button {
+    @include flex-center;
+
+    position: absolute;
+    right: -4px;
+    bottom: 4px;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: none;
+    border-radius: $radius-round;
+    background-color: $color-surface;
+    box-shadow: $shadow-card;
+    color: $color-text-muted;
+    transition: color $transition-fast;
+
+    &:hover {
+      color: $color-text;
+    }
+  }
+
+  &__input {
+    @include visually-hidden;
+  }
+
+  &__error {
+    max-width: 160px;
+    font-size: $font-size-xs;
+    text-align: center;
+    color: $color-danger;
+  }
+}

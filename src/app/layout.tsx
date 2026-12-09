@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
 import { Open_Sans } from 'next/font/google';
+import { NextIntlClientProvider } from 'next-intl';
+import { getLocale, getTranslations } from 'next-intl/server';
 import type { ReactNode } from 'react';
 
-import messages from '@/messages/en.json';
 import StoreProvider from '@/store/StoreProvider';
 import '@/styles/globals.scss';
 
@@ -13,16 +14,24 @@ const openSans = Open_Sans({
   display: 'swap',
 });
 
-export const metadata: Metadata = {
-  title: messages.metadata.title,
-  description: messages.metadata.description,
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations();
 
-export default function RootLayout({ children }: { children: ReactNode }) {
+  return {
+    title: t('metadata.title'),
+    description: t('metadata.description'),
+  };
+}
+
+export default async function RootLayout({ children }: { children: ReactNode }) {
+  const locale = await getLocale();
+
   return (
-    <html lang="en" className={openSans.variable}>
-      <body>
-        <StoreProvider>{children}</StoreProvider>
+    <html lang={locale} className={openSans.variable}>
+      <body suppressHydrationWarning>
+        <NextIntlClientProvider>
+          <StoreProvider>{children}</StoreProvider>
+        </NextIntlClientProvider>
       </body>
     </html>
   );

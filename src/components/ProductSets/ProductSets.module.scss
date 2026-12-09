@@ -1,0 +1,27 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.product-sets {
+  padding: $space-xl;
+
+  &__title {
+    margin-bottom: $space-xl;
+    font-size: $font-size-xl;
+    font-weight: $font-weight-bold;
+  }
+
+  &__empty {
+    color: $color-text-muted;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-sm;
+    container: product-sets / inline-size;
+  }
+
+  @include media-down(lg) {
+    padding: $space-lg $space-md;
+  }
+}

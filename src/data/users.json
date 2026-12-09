@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "email": "manager@inventory.test",
+    "name": {
+      "en": "Inventory manager",
+      "ru": "Менеджер склада"
+    },
+    "passwordHash": "3c4c3eb96a74c3ab8d8c8866718ca44b:d81b17e76e06e4db55b2fd022322eea753f41c62521ec2e39d4ce8e71d618c66ecd8ec857a8296945e5ed8bdd5be955c8826df62d8bd66c6aa2f890b85b92a3b"
+  }
+]

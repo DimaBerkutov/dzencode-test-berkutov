@@ -1,0 +1,129 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.order-card {
+  @include card;
+
+  display: flex;
+  min-height: 72px;
+  transition: box-shadow $transition-fast;
+
+  &:hover {
+    box-shadow: $shadow-popup;
+  }
+
+  &__open {
+    display: flex;
+    flex: 1;
+    gap: $space-lg;
+    align-items: center;
+    min-width: 0;
+    padding: 0 0 0 $space-lg;
+    border: none;
+    background: none;
+    text-align: left;
+  }
+
+  &__title {
+    @include text-ellipsis;
+
+    flex: 1;
+    min-width: 0;
+    font-size: $font-size-lg;
+    color: $color-text-muted;
+    text-decoration: underline;
+    text-decoration-color: $color-border-dark;
+    text-underline-offset: 6px;
+  }
+
+  &__icon {
+    @include flex-center;
+
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border: 1px solid $color-border-dark;
+    border-radius: $radius-round;
+  }
+
+  &__count,
+  &__date {
+    display: flex;
+    flex-shrink: 0;
+    flex-direction: column;
+  }
+
+  &__count {
+    width: 76px;
+    font-size: $font-size-lg;
+    line-height: 1.2;
+  }
+
+  &__count-label {
+    line-height: 1.4;
+  }
+
+  &__count-label,
+  &__date-short {
+    font-size: $font-size-xs;
+    color: $color-text-muted;
+  }
+
+  &__date {
+    width: 130px;
+  }
+
+  &__totals {
+    flex-shrink: 0;
+    width: 150px;
+  }
+
+  &__arrow {
+    @include flex-center;
+
+    align-self: stretch;
+    width: 44px;
+    margin-left: auto;
+    background-color: $color-border-dark;
+    color: $color-surface;
+  }
+
+  &__delete {
+    flex-shrink: 0;
+    width: 56px;
+    border: none;
+    background: none;
+    color: $color-text-muted;
+    transition: color $transition-fast;
+
+    &:hover {
+      color: $color-danger;
+    }
+  }
+
+  &--selected {
+    box-shadow: $shadow-popup;
+  }
+
+  @include media-down(md) {
+    &__open {
+      flex-wrap: wrap;
+      gap: $space-sm $space-md;
+      padding: $space-sm 0 $space-sm $space-md;
+    }
+
+    &__title {
+      flex-basis: 100%;
+    }
+
+    &__count,
+    &__date,
+    &__totals {
+      width: auto;
+    }
+
+    &__arrow {
+      margin-block: -$space-sm;
+    }
+  }
+}

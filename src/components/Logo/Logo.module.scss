@@ -1,0 +1,22 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.logo {
+  display: flex;
+  flex-shrink: 0;
+  gap: $space-sm;
+  align-items: center;
+  color: $color-accent-dark;
+
+  &__title {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-bold;
+    text-transform: uppercase;
+  }
+
+  &--adaptive &__title {
+    @include media-down(md) {
+      @include visually-hidden;
+    }
+  }
+}

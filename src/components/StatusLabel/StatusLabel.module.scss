@@ -1,0 +1,13 @@
+@use 'variables' as *;
+
+.status-label {
+  flex: none;
+
+  &--free {
+    color: $color-status-free;
+  }
+
+  &--repair {
+    color: $color-text;
+  }
+}
