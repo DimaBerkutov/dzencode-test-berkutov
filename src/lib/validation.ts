@@ -112,7 +112,7 @@ export function parseProductInput(input: Input): ParseResult<ProductInput> {
       serialNumber: Number(input.serialNumber),
       type: input.type as ProductType,
       specification: String(input.specification).trim(),
-      status: input.status === 'repair' ? 'repair' : 'free',
+      status: input.status === 'repair' ? 'repair' : 'available',
       isNew: input.isNew === 1 ? 1 : 0,
       guaranteeStart: String(input.guaranteeStart),
       guaranteeEnd: String(input.guaranteeEnd),

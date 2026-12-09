@@ -18,7 +18,7 @@
       "UAH": "UAH"
     },
     "status": {
-      "free": "Available",
+      "available": "Available",
       "repair": "In repair"
     },
     "statusCount": "{count} {status}"

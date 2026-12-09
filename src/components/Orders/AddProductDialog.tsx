@@ -14,7 +14,7 @@ const initialValues = {
   serialNumber: '',
   type: '',
   specification: '',
-  status: 'free',
+  status: 'available',
   isNew: '1',
   price: '',
   guaranteeStart: '',

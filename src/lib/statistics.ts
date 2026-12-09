@@ -4,7 +4,7 @@ import type { Warehouse } from '@/types/warehouse';
 
 export interface TypeStatistics {
   type: ProductType;
-  free: number;
+  available: number;
   repair: number;
 }
 
@@ -19,7 +19,7 @@ export function countProductsByType(products: Product[]): TypeStatistics[] {
 
     return {
       type,
-      free: productsOfType.filter((product) => product.status === 'free').length,
+      available: productsOfType.filter((product) => product.status === 'available').length,
       repair: productsOfType.filter((product) => product.status === 'repair').length,
     };
   });

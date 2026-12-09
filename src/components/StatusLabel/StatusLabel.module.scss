@@ -3,8 +3,8 @@
 .status-label {
   flex: none;
 
-  &--free {
-    color: $color-status-free;
+  &--available {
+    color: $color-status-available;
   }
 
   &--repair {

@@ -6,7 +6,7 @@ import Prices from '@/components/Prices/Prices';
 import StatusDot from '@/components/StatusDot/StatusDot';
 import StatusLabel from '@/components/StatusLabel/StatusLabel';
 import { classNames } from '@/lib/classNames';
-import { formatLongDate, formatNumericDate, formatShortDate } from '@/lib/format';
+import { formatLongDate, formatShortDate } from '@/lib/format';
 import type { Product } from '@/types/product';
 
 import styles from './ProductRow.module.scss';
@@ -48,19 +48,26 @@ export default function ProductRow({ product, orderTitle, isFirst, onDelete }: P
         <p className={styles['product-row__title']} title={product.title}>
           {product.title}
         </p>
+        <p className={styles['product-row__type']}>{t(`productTypes.${product.type}`)}</p>
         <p className={styles['product-row__serial']}>{t('common.serialNumber', { value: product.serialNumber })}</p>
       </div>
 
       <StatusLabel status={product.status} className={styles['product-row__status']} />
 
       <div className={styles['product-row__guarantee']}>
-        <p>
-          <span className={styles['product-row__label']}>{t('products.guaranteeFrom')}</span>{' '}
-          <time dateTime={product.guarantee.start}>{formatNumericDate(product.guarantee.start)}</time>
+        <p className={styles['product-row__guarantee-date']}>
+          <span className={styles['product-row__label']}>{t('products.guaranteeFrom')}</span>
+          <time dateTime={product.guarantee.start} className={styles['product-row__guarantee-time']}>
+            <span className={styles['product-row__date-short']}>{formatShortDate(product.guarantee.start)}</span>
+            {formatLongDate(product.guarantee.start, locale)}
+          </time>
         </p>
-        <p>
-          <span className={styles['product-row__label']}>{t('products.guaranteeTo')}</span>{' '}
-          <time dateTime={product.guarantee.end}>{formatNumericDate(product.guarantee.end)}</time>
+        <p className={styles['product-row__guarantee-date']}>
+          <span className={styles['product-row__label']}>{t('products.guaranteeTo')}</span>
+          <time dateTime={product.guarantee.end} className={styles['product-row__guarantee-time']}>
+            <span className={styles['product-row__date-short']}>{formatShortDate(product.guarantee.end)}</span>
+            {formatLongDate(product.guarantee.end, locale)}
+          </time>
         </p>
       </div>
 

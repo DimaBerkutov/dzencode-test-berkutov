@@ -13,7 +13,7 @@ export interface Guarantee {
   end: string;
 }
 
-export const PRODUCT_STATUSES = ['free', 'repair'] as const;
+export const PRODUCT_STATUSES = ['available', 'repair'] as const;
 
 export type ProductStatus = (typeof PRODUCT_STATUSES)[number];
 

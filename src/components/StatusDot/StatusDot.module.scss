@@ -6,8 +6,8 @@
   height: 8px;
   border-radius: $radius-round;
 
-  &--free {
-    background-color: $color-status-free;
+  &--available {
+    background-color: $color-status-available;
   }
 
   &--repair {

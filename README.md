@@ -21,6 +21,7 @@ SPA for managing incoming orders and products (Orders & Products). dZENcode test
 - next-intl, jose (JWT), Recharts, React Leaflet
 - Socket.io (separate Node.js server in `server/`)
 - SCSS with BEM naming
+- Jest + React Testing Library
 - ESLint, Stylelint, Prettier, Husky + lint-staged
 
 ## Requirements
@@ -72,20 +73,30 @@ npm run start
 
 ## npm scripts
 
-| Script                 | Description                                           |
-| ---------------------- | ----------------------------------------------------- |
-| `npm run dev`          | start the development server and the Socket.io server |
-| `npm run build`        | create a production build                             |
-| `npm run start`        | run the production build and the Socket.io server     |
-| `npm run socket`       | run only the Socket.io server                         |
-| `npm run socket:dev`   | run only the Socket.io server with restart on changes |
-| `npm run lint`         | lint the code with ESLint                             |
-| `npm run lint:fix`     | run ESLint with auto-fix                              |
-| `npm run lint:styles`  | lint SCSS with Stylelint                              |
-| `npm run format`       | format the code with Prettier                         |
-| `npm run format:check` | check formatting without changing files               |
-| `npm run typecheck`    | run the TypeScript type check                         |
-| `npm run check`        | run all checks: types, ESLint, Stylelint, Prettier    |
+| Script                 | Description                                               |
+| ---------------------- | --------------------------------------------------------- |
+| `npm run dev`          | start the development server and the Socket.io server     |
+| `npm run build`        | create a production build                                 |
+| `npm run start`        | run the production build and the Socket.io server         |
+| `npm run socket`       | run only the Socket.io server                             |
+| `npm run socket:dev`   | run only the Socket.io server with restart on changes     |
+| `npm run lint`         | lint the code with ESLint                                 |
+| `npm run lint:fix`     | run ESLint with auto-fix                                  |
+| `npm run lint:styles`  | lint SCSS with Stylelint                                  |
+| `npm run format`       | format the code with Prettier                             |
+| `npm run format:check` | check formatting without changing files                   |
+| `npm run typecheck`    | run the TypeScript type check                             |
+| `npm run test`         | run unit tests                                            |
+| `npm run test:watch`   | run unit tests in watch mode                              |
+| `npm run check`        | run all checks: types, ESLint, Stylelint, Prettier, tests |
+
+## Tests
+
+Unit tests use Jest and React Testing Library. Test files are placed next to the code they test (`*.test.ts`, `*.test.tsx`).
+
+```bash
+npm run test
+```
 
 ## Project structure
 
@@ -105,6 +116,7 @@ src/
 ├─ messages/      # UI translations (en, ru)
 ├─ store/         # Redux store and RTK Query API
 ├─ styles/        # SCSS: variables, mixins, global styles
+├─ test/          # helpers for unit tests
 ├─ types/         # TypeScript types
 └─ proxy.ts       # redirects to the login page without a session
 ```

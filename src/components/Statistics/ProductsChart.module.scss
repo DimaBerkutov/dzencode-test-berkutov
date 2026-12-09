@@ -1,9 +1,9 @@
 @use 'variables' as *;
 
 .products-chart {
-  --chart-free: #{$color-status-free};
+  --chart-available: #{$color-status-available};
   --chart-repair: #{$color-status-repair};
-  --chart-free-label: #{$color-text};
+  --chart-available-label: #{$color-text};
   --chart-repair-label: #{$color-text-inverse};
   --chart-surface: #{$color-surface};
   --chart-grid: #{$color-border};

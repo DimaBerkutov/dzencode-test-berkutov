@@ -39,6 +39,7 @@ $row-indent: 8px + 60px + 2 * $space-md;
     text-underline-offset: 3px;
   }
 
+  &__type,
   &__serial,
   &__label,
   &__date-short {
@@ -51,8 +52,27 @@ $row-indent: 8px + 60px + 2 * $space-md;
   }
 
   &__guarantee {
+    display: flex;
     flex: none;
-    width: 120px;
+    flex-direction: column;
+    gap: $space-xs;
+    width: 136px;
+  }
+
+  &__guarantee-date {
+    display: flex;
+    gap: $space-xs;
+    align-items: baseline;
+  }
+
+  &__guarantee-time {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__label {
+    flex: none;
+    width: 32px;
   }
 
   &__condition {

@@ -17,11 +17,6 @@ export function formatLongDate(value: string, locale: string): string {
   return `${padNumber(date.getDate())} / ${month} / ${date.getFullYear()}`;
 }
 
-export function formatNumericDate(value: string): string {
-  const date = parseDate(value);
-  return `${padNumber(date.getDate())} / ${padNumber(date.getMonth() + 1)} / ${date.getFullYear()}`;
-}
-
 export function formatAmount(value: number, locale: string): string {
   return new Intl.NumberFormat(locale, { maximumFractionDigits: 2 }).format(value);
 }
