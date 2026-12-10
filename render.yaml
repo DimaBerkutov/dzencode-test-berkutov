@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: dzencode-inventory
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: NEXT_PUBLIC_SOCKET_URL
+        value: https://dzencode-inventory-socket.onrender.com
+
+  - type: web
+    name: dzencode-inventory-socket
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./server/Dockerfile
+    envVars:
+      - key: SOCKET_PORT
+        value: 10000
+      - key: CLIENT_URL
+        value: https://dzencode-inventory.onrender.com

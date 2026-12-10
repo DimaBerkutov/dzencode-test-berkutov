@@ -4,6 +4,7 @@
 node_modules
 coverage
 .env*
-Dockerfile
+**/Dockerfile
 docker-compose.yml
 *.md
+render.yaml

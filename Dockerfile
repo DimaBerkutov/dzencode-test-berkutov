@@ -23,12 +23,3 @@ COPY --from=build --chown=node:node /app/public ./public
 USER node
 EXPOSE 3000
 CMD ["node", "server.js"]
-
-FROM base AS socket
-ENV NODE_ENV=production
-COPY --chown=node:node package.json package-lock.json ./
-RUN npm ci --omit=dev --ignore-scripts
-COPY --chown=node:node server ./server
-USER node
-EXPOSE 4000
-CMD ["node", "server/index.ts"]
