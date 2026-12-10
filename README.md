@@ -25,36 +25,56 @@ SPA for managing incoming orders and products (Orders & Products). dZENcode test
 - Jest + React Testing Library
 - ESLint, Stylelint, Prettier, Husky + lint-staged
 
-## Requirements
-
-- Node.js 22.9+
-- npm 10+
-
 ## Getting started
 
+The app can be started with Node.js or with Docker. Both ways need a `JWT_SECRET`.
+
+### JWT secret
+
+`JWT_SECRET` is the key that signs session tokens. It can be any long random string: each developer creates their own, it is never committed. Generate one with one of these commands:
+
+With OpenSSL:
+
 ```bash
-npm install
-cp .env.example .env.local
+openssl rand -hex 32
 ```
 
-Set `JWT_SECRET` in `.env.local` to any long random string, for example:
+Or with Node.js:
 
 ```bash
 node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
 ```
 
-Start the development server and the Socket.io server:
-
-```bash
-npm run dev
-```
-
-The app will be available at http://localhost:3000, the Socket.io server at http://localhost:4000.
-
-Demo account:
+### Demo account
 
 - Email: `manager@inventory.test`
 - Password: `Inventory2026`
+
+### Option 1: Node.js
+
+Requirements: Node.js 22.9+, npm 10+.
+
+1. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Create the env file:
+
+   ```bash
+   cp .env.example .env.local
+   ```
+
+3. Paste the secret after `JWT_SECRET=` in `.env.local`.
+
+4. Start the development server and the Socket.io server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open http://localhost:3000 and log in with the demo account.
 
 Production build:
 
@@ -63,14 +83,40 @@ npm run build
 npm run start
 ```
 
+### Option 2: Docker
+
+Requirements: Docker with Docker Compose.
+
+1. Create the env file:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+2. Paste the secret after `JWT_SECRET=` in `.env`.
+
+3. Build and start the app and the Socket.io server:
+
+   ```bash
+   docker compose up --build -d
+   ```
+
+4. Open http://localhost:3000 and log in with the demo account.
+
+5. Stop the containers:
+
+   ```bash
+   docker compose down
+   ```
+
 ## Environment variables
 
-| Variable                 | Default                 | Description                                    |
-| ------------------------ | ----------------------- | ---------------------------------------------- |
-| `JWT_SECRET`             | —                       | secret key for signing session tokens          |
-| `NEXT_PUBLIC_SOCKET_URL` | `http://localhost:4000` | Socket.io server URL for the browser           |
-| `SOCKET_PORT`            | `4000`                  | port of the Socket.io server                   |
-| `CLIENT_URL`             | `http://localhost:3000` | app URL allowed by the Socket.io server (CORS) |
+| Variable                 | Default                 | Description                                              |
+| ------------------------ | ----------------------- | -------------------------------------------------------- |
+| `JWT_SECRET`             | —                       | secret key for signing session tokens                    |
+| `NEXT_PUBLIC_SOCKET_URL` | `http://localhost:4000` | Socket.io server URL for the browser (set at build time) |
+| `SOCKET_PORT`            | `4000`                  | port of the Socket.io server                             |
+| `CLIENT_URL`             | `http://localhost:3000` | app URL allowed by the Socket.io server (CORS)           |
 
 ## npm scripts
 

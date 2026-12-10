@@ -1,0 +1,9 @@
+.git
+.husky
+.next
+node_modules
+coverage
+.env*
+Dockerfile
+docker-compose.yml
+*.md
