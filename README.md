@@ -149,6 +149,7 @@ npm run test
 ## Project structure
 
 ```
+db/               # MySQL database schema and seed data
 server/           # Socket.io server for the active sessions counter
 src/
 ├─ app/           # pages and layouts (App Router)
@@ -188,3 +189,32 @@ All endpoints except login and logout require the session cookie.
 | `POST`   | `/api/products`       | add a product to an order                   |
 | `DELETE` | `/api/products/:id`   | delete a product                            |
 | `GET`    | `/api/warehouses`     | all warehouses                              |
+
+## Database schema
+
+The app keeps data in memory, but the data model is also described as a MySQL schema in `db/`:
+
+- `db/schema.sql`: tables, keys and relations
+- `db/seed.sql`: the same demo data as in `src/data`
+- `db/schema.mwb`: MySQL Workbench model with the diagram below
+
+![Database schema](db/schema.png)
+
+| Table            | Description                                               |
+| ---------------- | --------------------------------------------------------- |
+| `users`          | accounts for logging in                                   |
+| `warehouses`     | warehouses with map coordinates                           |
+| `orders`         | orders, each delivered to a warehouse                     |
+| `products`       | products of an order, deleted together with the order     |
+| `product_prices` | product prices in USD and UAH, one of them is the default |
+| `product_groups` | groups of products (Groups page)                          |
+| `employees`      | people responsible for products (Users page)              |
+
+To open the diagram in MySQL Workbench 8.0: File → Open Model → `db/schema.mwb`.
+
+To create the database with demo data in MySQL 8:
+
+```bash
+mysql -u root -p < db/schema.sql
+mysql -u root -p < db/seed.sql
+```
