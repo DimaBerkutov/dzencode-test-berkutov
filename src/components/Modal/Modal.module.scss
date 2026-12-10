@@ -2,7 +2,7 @@
 @use 'mixins' as *;
 
 .modal {
-  width: min(790px, calc(100% - #{$space-xl}));
+  width: min(790px, calc(100% - $space-xl));
   max-width: none;
   padding: 0;
   overflow: visible;

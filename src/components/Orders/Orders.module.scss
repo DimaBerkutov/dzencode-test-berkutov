@@ -53,7 +53,7 @@
 
   &__details {
     position: sticky;
-    top: calc(#{$header-height} + #{$space-md});
+    top: calc($header-height + $space-md);
     flex: 1 1 0;
     min-width: 0;
     opacity: 0;

@@ -19,6 +19,8 @@
   &__sessions {
     flex-shrink: 0;
     margin-left: auto;
+    padding-top: calc(1lh + $space-xs);
+    font-size: $font-size-sm;
   }
 
   &__clock {

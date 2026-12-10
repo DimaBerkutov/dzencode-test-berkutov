@@ -163,7 +163,7 @@ $row-indent: 8px + 60px + 2 * $space-md;
     &__price,
     &__date,
     &__link {
-      flex: 0 0 calc((100% - #{$row-indent} - 2 * #{$space-md}) / 3);
+      flex: 0 0 calc((100% - $row-indent - 2 * $space-md) / 3);
     }
 
     &__guarantee,
@@ -186,7 +186,7 @@ $row-indent: 8px + 60px + 2 * $space-md;
     &__price,
     &__date,
     &__link {
-      flex-basis: calc((100% - #{$space-md}) / 2);
+      flex-basis: calc((100% - $space-md) / 2);
       margin-left: 0;
     }
   }

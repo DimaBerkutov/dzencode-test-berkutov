@@ -1,17 +1,33 @@
 'use client';
 
 import { useLocale, useTranslations } from 'next-intl';
-import { useEffect, useState } from 'react';
+import { useSyncExternalStore } from 'react';
 
 import ClockIcon from '@/components/icons/ClockIcon';
 import { toDateString } from '@/lib/format';
 
 import styles from './Clock.module.scss';
 
+const MINUTE = 60_000;
+
+function subscribe(onTick: () => void) {
+  const timer = setInterval(onTick, 1000);
+
+  return () => clearInterval(timer);
+}
+
+function getMinute() {
+  return Math.floor(Date.now() / MINUTE) * MINUTE;
+}
+
+function getServerMinute() {
+  return null;
+}
+
 export default function Clock() {
   const t = useTranslations();
   const locale = useLocale();
-  const [now, setNow] = useState(() => new Date());
+  const minute = useSyncExternalStore(subscribe, getMinute, getServerMinute);
 
   const formats = {
     day: new Intl.DateTimeFormat(locale, { day: '2-digit' }),
@@ -20,29 +36,27 @@ export default function Clock() {
     time: new Intl.DateTimeFormat(locale, { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }),
   };
 
-  useEffect(() => {
-    const timer = setInterval(() => setNow(new Date()), 1000);
-
-    return () => clearInterval(timer);
-  }, []);
-
-  const time = formats.time.format(now);
-  const date = t('header.date', {
-    day: formats.day.format(now),
-    month: formats.month.format(now),
-    year: formats.year.format(now),
-  });
+  const now = minute === null ? null : new Date(minute);
+  const time = now ? formats.time.format(now) : '';
 
   return (
     <div className={styles.clock}>
       <span className={styles.clock__today}>{t('header.today')}</span>
-      <time dateTime={toDateString(now)} className={styles.clock__date} suppressHydrationWarning>
-        {date}
-      </time>
-      <time dateTime={time} className={styles.clock__time} suppressHydrationWarning>
-        <ClockIcon className={styles.clock__icon} />
-        {time}
-      </time>
+      {now && (
+        <>
+          <time dateTime={toDateString(now)} className={styles.clock__date}>
+            {t('header.date', {
+              day: formats.day.format(now),
+              month: formats.month.format(now),
+              year: formats.year.format(now),
+            })}
+          </time>
+          <time dateTime={time} className={styles.clock__time}>
+            <ClockIcon className={styles.clock__icon} />
+            {time}
+          </time>
+        </>
+      )}
     </div>
   );
 }

@@ -17,7 +17,7 @@
   &__sidebar {
     position: sticky;
     top: $header-height;
-    height: calc(100vh - #{$header-height});
+    height: calc(100vh - $header-height);
   }
 
   &__content {

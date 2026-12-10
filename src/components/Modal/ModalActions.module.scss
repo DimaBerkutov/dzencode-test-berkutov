@@ -19,7 +19,7 @@
   }
 
   &__cancel {
-    padding: calc(#{$space-md} - 2px) calc(#{$space-xl} - 2px);
+    padding: calc($space-md - 2px) calc($space-xl - 2px);
     border: 2px solid $color-text-inverse;
     border-radius: $radius-pill;
     background: none;
@@ -65,7 +65,7 @@
     gap: $space-md;
 
     &__cancel {
-      padding-inline: calc(#{$space-lg} - 2px);
+      padding-inline: calc($space-lg - 2px);
     }
 
     &__confirm {
