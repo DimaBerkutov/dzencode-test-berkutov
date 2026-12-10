@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: dzencode-inventory
+    name: inventory-orders-demo
     runtime: docker
     plan: free
     region: frankfurt
@@ -9,10 +9,10 @@ services:
       - key: JWT_SECRET
         generateValue: true
       - key: NEXT_PUBLIC_SOCKET_URL
-        value: https://dzencode-inventory-socket.onrender.com
+        value: https://inventory-orders-demo-socket.onrender.com
 
   - type: web
-    name: dzencode-inventory-socket
+    name: inventory-orders-demo-socket
     runtime: docker
     plan: free
     region: frankfurt
@@ -21,4 +21,4 @@ services:
       - key: SOCKET_PORT
         value: 10000
       - key: CLIENT_URL
-        value: https://dzencode-inventory.onrender.com
+        value: https://inventory-orders-demo.onrender.com
