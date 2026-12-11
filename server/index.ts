@@ -10,6 +10,8 @@ const CLIENT_URL = process.env.CLIENT_URL ?? 'http://localhost:3000';
 const httpServer = createServer();
 const io = new Server<Record<string, never>, ServerToClientEvents>(httpServer, {
   cors: { origin: CLIENT_URL },
+  pingInterval: 10_000,
+  pingTimeout: 5_000,
 });
 
 function emitSessions() {

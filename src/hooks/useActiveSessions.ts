@@ -13,7 +13,7 @@ export function useActiveSessions(): number | null {
     import('socket.io-client').then(({ io }) => {
       if (!isActive) return;
 
-      socket = io(SOCKET_URL);
+      socket = io(SOCKET_URL, { transports: ['websocket'], closeOnBeforeunload: true });
       socket.on('sessions', setCount);
       socket.on('disconnect', () => setCount(null));
     });
