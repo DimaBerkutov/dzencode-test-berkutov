@@ -2,6 +2,12 @@
 
 SPA for managing incoming orders and products (Orders & Products). dZENcode test task.
 
+## Live demo
+
+https://inventory-orders-demo.onrender.com
+
+Log in with the [demo account](#demo-account). The app is hosted on the free plan of Render: after 15 minutes without visits it goes to sleep, so the first page load can take about a minute. Data is kept in memory, so changes are reset when the server restarts.
+
 ## Features
 
 - Orders: list with order details, add an order, add and delete products, delete an order
